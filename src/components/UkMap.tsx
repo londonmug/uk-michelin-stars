@@ -37,6 +37,15 @@ const OSM_TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const OSM_ATTRIBUTION =
   '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
 
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function createMichelinIcon(stars: 1 | 2 | 3, greenStar: boolean, isSelected: boolean): L.DivIcon {
   const size = stars === 3 ? 34 : stars === 2 ? 30 : 26;
   const label = '★'.repeat(stars);
@@ -176,9 +185,9 @@ export const UkMap: React.FC<UkMapProps> = ({
       });
 
       marker.bindTooltip(
-        `<strong>${restaurant.name}</strong><br/>${'★'.repeat(restaurant.michelin_stars)} · ${
-          restaurant.city
-        } · ${item.bayesianScore.toFixed(2)}`,
+        `<strong>${escapeHtml(restaurant.name)}</strong><br/>${'★'.repeat(
+          restaurant.michelin_stars
+        )} · ${escapeHtml(restaurant.city)} · ${item.bayesianScore.toFixed(2)}`,
         { direction: 'top', offset: [0, -14] }
       );
 

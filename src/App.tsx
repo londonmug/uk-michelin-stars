@@ -2,7 +2,6 @@ import React, { useEffect, useMemo, useState } from 'react';
 import {
   Award,
   Columns2,
-  Database,
   Heart,
   Leaf,
   ListOrdered,
@@ -28,14 +27,12 @@ import { buildRankedRestaurants, formatNumber, formatUkDate } from './utils/rank
 import { UkMap } from './components/UkMap';
 import { Leaderboard } from './components/Leaderboard';
 import { RestaurantModal } from './components/RestaurantModal';
-import { ImportModal } from './components/ImportModal';
 
-const SEED_DATASET = seedDataRaw as DatasetPayload;
+const DATASET = seedDataRaw as DatasetPayload;
 
 const STORAGE_KEYS = {
   theme: 'uk-michelin-theme',
   favourites: 'uk-michelin-favourites',
-  customDataset: 'uk-michelin-custom-dataset',
 };
 
 const DEFAULT_FILTERS: FilterState = {
@@ -72,26 +69,7 @@ function loadInitialFavourites(): Set<string> {
   return new Set();
 }
 
-function loadInitialDataset(): { data: DatasetPayload; isCustom: boolean } {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEYS.customDataset);
-    if (raw) {
-      const parsed = JSON.parse(raw) as DatasetPayload;
-      if (Array.isArray(parsed.restaurants) && Array.isArray(parsed.review_stats)) {
-        return { data: parsed, isCustom: true };
-      }
-    }
-  } catch {
-    // ignore
-  }
-  return { data: SEED_DATASET, isCustom: false };
-}
-
 export const App: React.FC = () => {
-  const initialDataset = useMemo(() => loadInitialDataset(), []);
-  const [dataset, setDataset] = useState<DatasetPayload>(initialDataset.data);
-  const [isCustomDataset, setIsCustomDataset] = useState<boolean>(initialDataset.isCustom);
-
   const [theme, setTheme] = useState<'light' | 'dark'>(loadInitialTheme);
   const [viewMode, setViewMode] = useState<ViewMode>('split');
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
@@ -99,7 +77,6 @@ export const App: React.FC = () => {
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [detailId, setDetailId] = useState<string | null>(null);
-  const [importOpen, setImportOpen] = useState(false);
   const [bayesianPopoverOpen, setBayesianPopoverOpen] = useState(false);
   const [mapBounds, setMapBounds] = useState<MapBoundsBox | null>(null);
 
@@ -121,20 +98,20 @@ export const App: React.FC = () => {
   }, [favourites]);
 
   const cuisines = useMemo(() => {
-    const set = new Set(dataset.restaurants.map((r) => r.cuisine));
+    const set = new Set(DATASET.restaurants.map((r) => r.cuisine));
     return Array.from(set).sort((a, b) => a.localeCompare(b, 'en-GB'));
-  }, [dataset.restaurants]);
+  }, []);
 
   const { ranked, globalMean, allMatchedBeforeBounds } = useMemo(
     () =>
       buildRankedRestaurants(
-        dataset.restaurants,
-        dataset.review_stats,
+        DATASET.restaurants,
+        DATASET.review_stats,
         filters,
         favourites,
         mapBounds
       ),
-    [dataset, filters, favourites, mapBounds]
+    [filters, favourites, mapBounds]
   );
 
   // Keep map pins showing all filter-matched restaurants even while map-bounds sync filters the leaderboard
@@ -156,26 +133,6 @@ export const App: React.FC = () => {
       else next.add(id);
       return next;
     });
-  };
-
-  const handleApplyDataset = (next: DatasetPayload) => {
-    setDataset(next);
-    setIsCustomDataset(true);
-    try {
-      localStorage.setItem(STORAGE_KEYS.customDataset, JSON.stringify(next));
-    } catch {
-      // ignore quota limits for large imports
-    }
-  };
-
-  const handleResetSeed = () => {
-    setDataset(SEED_DATASET);
-    setIsCustomDataset(false);
-    try {
-      localStorage.removeItem(STORAGE_KEYS.customDataset);
-    } catch {
-      // ignore
-    }
   };
 
   const handleSelectFromLeaderboard = (id: string) => {
@@ -212,11 +169,11 @@ export const App: React.FC = () => {
             <h1 className="brand-title">
               <span>UK Michelin Stars</span>
               <span className="brand-edition">
-                2026 Guide · {dataset.restaurants.length}/{dataset.meta.total_uk_guide_count} UK
+                2026 Guide · {DATASET.restaurants.length}/{DATASET.meta.total_uk_guide_count} UK
               </span>
             </h1>
             <p className="brand-subtitle">
-              UK 1–5★ review rankings · Synced {formatUkDate(dataset.meta.last_synced)}
+              UK 1–5★ review rankings · Synced {formatUkDate(DATASET.meta.last_synced)}
             </p>
           </div>
         </div>
@@ -254,16 +211,6 @@ export const App: React.FC = () => {
               <span>Leaderboard</span>
             </button>
           </div>
-
-          <button
-            type="button"
-            className="btn"
-            onClick={() => setImportOpen(true)}
-            title="Import CSV/JSON or refresh the ~205 UK Michelin dataset"
-          >
-            <Database size={14} />
-            <span>Import Data</span>
-          </button>
 
           <button
             type="button"
@@ -530,7 +477,7 @@ export const App: React.FC = () => {
         {viewMode !== 'map' && (
           <Leaderboard
             items={ranked}
-            totalDatasetCount={dataset.restaurants.length}
+            totalDatasetCount={DATASET.restaurants.length}
             selectedId={selectedId}
             sortBy={filters.sortBy}
             platform={filters.platform}
@@ -551,16 +498,6 @@ export const App: React.FC = () => {
         isFavourite={detailItem ? favourites.has(detailItem.restaurant.id) : false}
         onToggleFavourite={handleToggleFavourite}
         onClose={() => setDetailId(null)}
-      />
-
-      {/* Admin Data Import Modal */}
-      <ImportModal
-        open={importOpen}
-        dataset={dataset}
-        isCustomDataset={isCustomDataset}
-        onApplyDataset={handleApplyDataset}
-        onResetSeed={handleResetSeed}
-        onClose={() => setImportOpen(false)}
       />
     </div>
   );

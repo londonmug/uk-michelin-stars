@@ -19,7 +19,7 @@ An editorial web application mapping Michelin-starred restaurants across the Uni
 - **Data Architecture & Admin Ingestion Pipeline**
   - Relational schema ([schema/schema.sql](schema/schema.sql)) and JSON datastore ([src/data/seed-data.json](src/data/seed-data.json)) with `restaurants` and `review_stats` tables.
   - Complete **205 real UK Michelin-starred restaurants** from the **2026 Michelin Guide Great Britain & Ireland** (181 England, 15 Scotland, 7 Wales, 2 Northern Ireland).
-  - Drag-and-drop **Import Data** modal in the browser plus a Node CLI ingestion pipeline ([scripts/import-data.mjs](scripts/import-data.mjs)) supporting CSV, JSON, and batch aggregator exports (**Outscraper**, **Apify**, **DataForSEO**) to populate all ~205 UK venues without editing frontend code.
+  - Public frontend is strictly **read-only** for safe sharing; data updates run exclusively via the offline/admin Node CLI ingestion pipeline ([scripts/import-data.mjs](scripts/import-data.mjs)) supporting CSV, JSON, and batch aggregator exports (**Outscraper**, **Apify**, **DataForSEO**) without editing frontend code.
 
 ## Quick Start
 

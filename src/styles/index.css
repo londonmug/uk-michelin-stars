@@ -1210,34 +1210,6 @@ button {
   border-bottom: none;
 }
 
-/* Import Dropzone */
-.dropzone {
-  border: 2px dashed var(--border-strong);
-  border-radius: var(--radius-md);
-  padding: 26px 20px;
-  text-align: center;
-  background: var(--bg-elevated);
-  cursor: pointer;
-  transition: border-color 0.15s, background 0.15s;
-}
-
-.dropzone:hover,
-.dropzone.dragging {
-  border-color: var(--michelin-3);
-  background: var(--michelin-3-soft);
-}
-
-.code-block {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  padding: 12px;
-  overflow-x: auto;
-  line-height: 1.55;
-}
-
 .empty-state {
   text-align: center;
   padding: 48px 20px;
