@@ -1,0 +1,121 @@
+export type MichelinStarLevel = 1 | 2 | 3;
+
+export type UKNation = 'England' | 'Scotland' | 'Wales' | 'Northern Ireland';
+
+export type UKRegion =
+  | 'London'
+  | 'South East'
+  | 'South West'
+  | 'North West'
+  | 'Yorkshire & Humber'
+  | 'North East'
+  | 'Midlands'
+  | 'East of England'
+  | 'Scotland'
+  | 'Wales'
+  | 'Northern Ireland';
+
+export type PriceTier = '££' | '£££' | '££££';
+
+export type ReviewPlatform = 'google' | 'tripadvisor' | 'opentable' | 'yelp';
+
+export type PlatformFilter = 'all' | ReviewPlatform;
+
+export interface Restaurant {
+  id: string;
+  name: string;
+  address: string;
+  postcode: string;
+  city: string;
+  region: UKRegion;
+  nation: UKNation;
+  lat: number;
+  lng: number;
+  michelin_stars: MichelinStarLevel;
+  green_star: boolean;
+  cuisine: string;
+  price_tier: PriceTier;
+  website_url: string;
+  michelin_url: string;
+  google_maps_url: string;
+  tripadvisor_url: string;
+  summary: string;
+}
+
+export interface ReviewStat {
+  restaurant_id: string;
+  platform: ReviewPlatform;
+  five_star_count: number;
+  four_star_count: number;
+  three_star_count: number;
+  two_star_count: number;
+  one_star_count: number;
+  total_reviews: number;
+  average_rating: number;
+  last_updated: string; // ISO YYYY-MM-DD
+}
+
+export interface StarHistogram {
+  five: number;
+  four: number;
+  three: number;
+  two: number;
+  one: number;
+  total: number;
+  fivePct: number;
+  fourPct: number;
+  threePct: number;
+  twoPct: number;
+  onePct: number;
+}
+
+export interface RankedRestaurant {
+  restaurant: Restaurant;
+  rank: number;
+  histogram: StarHistogram;
+  averageRating: number;
+  bayesianScore: number;
+  lastUpdated: string;
+  platformBreakdown: Partial<Record<ReviewPlatform, ReviewStat>>;
+}
+
+export type SortOption =
+  | 'bayesian_score'
+  | 'five_star_count'
+  | 'five_star_pct'
+  | 'lowest_one_star_pct'
+  | 'total_reviews';
+
+export type ViewMode = 'split' | 'map' | 'leaderboard';
+
+export interface MapBoundsBox {
+  north: number;
+  south: number;
+  east: number;
+  west: number;
+}
+
+export interface FilterState {
+  search: string;
+  stars: 'all' | MichelinStarLevel;
+  greenStarOnly: boolean;
+  region: 'all' | UKRegion | UKNation;
+  cuisine: 'all' | string;
+  platform: PlatformFilter;
+  sortBy: SortOption;
+  favouritesOnly: boolean;
+  syncToMapBounds: boolean;
+  bayesianPriorWeight: number;
+}
+
+export interface DatasetPayload {
+  meta: {
+    guide_edition: string;
+    scope: string;
+    last_synced: string;
+    total_uk_guide_count: number;
+    note: string;
+  };
+  restaurants: Restaurant[];
+  review_stats: ReviewStat[];
+}

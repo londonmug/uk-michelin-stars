@@ -1,0 +1,30 @@
+{
+  "name": "uk-michelin-stars",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive map and Bayesian review leaderboard for UK Michelin-starred restaurants across Google, TripAdvisor, OpenTable, and Yelp.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "import:data": "node scripts/import-data.mjs",
+    "test:ranking": "node --test scripts/ranking.test.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "@types/leaflet.markercluster": "^1.5.4",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

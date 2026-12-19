@@ -1,0 +1,9 @@
+restaurant_id,platform,five_star_count,four_star_count,three_star_count,two_star_count,one_star_count,last_updated
+home-by-james-sommerin,google,412,24,6,3,4,2026-12-19
+home-by-james-sommerin,tripadvisor,285,19,5,2,3,2026-12-19
+home-by-james-sommerin,opentable,128,8,2,1,1,2026-12-19
+home-by-james-sommerin,yelp,15,2,0,0,0,2026-12-19
+timberyard-edinburgh,google,1190,115,38,14,19,2026-12-19
+timberyard-edinburgh,tripadvisor,940,104,35,15,21,2026-12-19
+timberyard-edinburgh,opentable,380,31,9,4,3,2026-12-19
+timberyard-edinburgh,yelp,62,9,3,1,2,2026-12-19
