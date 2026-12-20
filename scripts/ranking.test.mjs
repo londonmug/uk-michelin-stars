@@ -14,9 +14,48 @@ test('seed dataset covers all 205 UK 2026 Michelin venues across all four nation
   assert.equal(data.restaurants.length, 205, `Expected 205 UK 2026 restaurants, got ${data.restaurants.length}`);
 
   const names = new Set(data.restaurants.map((r) => r.name.toLowerCase()));
-  for (const spot of ['wilsons', 'chez bruce', 'trinity', "l'enclume", 'core by clare smyth', 'ox']) {
+  for (const spot of ['wilsons', 'chez bruce', 'trinity', "l'enclume", 'core by clare smyth', 'ox', 'the neptune', 'home']) {
     assert.ok(names.has(spot), `Expected "${spot}" to be present in 2026 UK dataset`);
   }
+
+  // Every restaurant must have a real official website (no google.com/search fallback), valid UK postcode, and valid UK coordinates
+  const REGION_BOXES = {
+    London: [51.28, 51.70, -0.52, 0.34],
+    'South East': [50.55, 52.10, -1.95, 1.50],
+    'South West': [49.90, 52.15, -5.80, -1.50],
+    'North West': [52.95, 55.20, -3.65, -1.85],
+    'Yorkshire & Humber': [53.30, 54.65, -2.60, 0.25],
+    'North East': [54.45, 55.85, -2.70, -0.80],
+    Midlands: [51.80, 53.75, -3.20, 0.35],
+    'East of England': [51.45, 53.05, -0.75, 1.80],
+    Scotland: [54.60, 60.90, -7.80, -0.70],
+    Wales: [51.35, 53.45, -5.45, -2.60],
+    'Northern Ireland': [54.00, 55.40, -8.20, -5.40],
+  };
+
+  for (const r of data.restaurants) {
+    assert.ok(r.postcode && r.postcode.length >= 5, `Missing postcode for ${r.name}`);
+    assert.ok(
+      /^https?:\/\//i.test(r.website_url) && !r.website_url.includes('google.com/search'),
+      `Missing direct official website for ${r.name}: ${r.website_url}`
+    );
+    assert.ok(!/<[^>]+>/.test(r.name), `HTML tag leaked in restaurant name: ${r.name}`);
+    const [minLat, maxLat, minLng, maxLng] = REGION_BOXES[r.region];
+    assert.ok(
+      r.lat >= minLat && r.lat <= maxLat && r.lng >= minLng && r.lng <= maxLng,
+      `Coordinates out of region for ${r.name} (${r.city}, ${r.region}): ${r.lat}, ${r.lng}`
+    );
+  }
+
+  // Spot-check previously misplaced venues
+  const neptune = data.restaurants.find((r) => r.id === 'the-neptune');
+  assert.equal(neptune.postcode, 'PE36 6HZ');
+  assert.ok(neptune.lng > 0.4 && neptune.lat > 52.9, 'The Neptune must be in Old Hunstanton, Norfolk');
+
+  const home = data.restaurants.find((r) => r.id === 'home');
+  assert.equal(home.postcode, 'CF64 3EB');
+  assert.equal(home.city, 'Penarth');
+  assert.ok(home.lng > -3.25 && home.lng < -3.12, 'Home must be in Penarth, not Cowbridge');
 
   const nations = new Set(data.restaurants.map((r) => r.nation));
   for (const expected of ['England', 'Scotland', 'Wales', 'Northern Ireland']) {
