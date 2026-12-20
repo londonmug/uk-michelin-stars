@@ -8,7 +8,13 @@ import {
   MapPin,
   X,
 } from 'lucide-react';
-import type { RankedRestaurant, ReviewStat } from '../types/michelin';
+import type {
+  HistoryPayload,
+  PlatformFilter,
+  RankedRestaurant,
+  ReviewStat,
+  TrendWindow,
+} from '../types/michelin';
 import {
   computeAverageFromHistogram,
   computeHistogram,
@@ -19,9 +25,13 @@ import {
   PLATFORMS,
 } from '../utils/ranking';
 import { MichelinBadge, PlatformStackedChart, StarHistogramChart } from './StarVisuals';
+import { HistoricalTrendPanel } from './TrendChart';
 
 interface RestaurantModalProps {
   item: RankedRestaurant | null;
+  history: HistoryPayload;
+  activePlatform: PlatformFilter;
+  activeWindow: TrendWindow;
   isFavourite: boolean;
   onToggleFavourite: (id: string) => void;
   onClose: () => void;
@@ -29,6 +39,9 @@ interface RestaurantModalProps {
 
 export const RestaurantModal: React.FC<RestaurantModalProps> = ({
   item,
+  history,
+  activePlatform,
+  activeWindow,
   isFavourite,
   onToggleFavourite,
   onClose,
@@ -187,6 +200,16 @@ export const RestaurantModal: React.FC<RestaurantModalProps> = ({
               {combinedHistogram.fivePct.toFixed(1)}% / {combinedHistogram.onePct.toFixed(1)}%
             </span>
           </div>
+        </div>
+
+        {/* Historical Review Trend & Momentum Chart */}
+        <div className="modal-section">
+          <HistoricalTrendPanel
+            history={history}
+            restaurantId={restaurant.id}
+            initialPlatform={activePlatform}
+            initialWindow={activeWindow}
+          />
         </div>
 
         {/* Stacked Bar Chart per Platform */}

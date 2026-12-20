@@ -9,6 +9,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "import:data": "node scripts/import-data.mjs",
+    "sync:reviews": "node scripts/sync-providers.mjs",
     "test:ranking": "node --test scripts/ranking.test.mjs"
   },
   "dependencies": {

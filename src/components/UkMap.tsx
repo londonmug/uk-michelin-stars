@@ -14,6 +14,7 @@ import {
 import type { MapBoundsBox, PlatformFilter, RankedRestaurant } from '../types/michelin';
 import { formatNumber, PLATFORM_LABELS } from '../utils/ranking';
 import { MichelinBadge, StarHistogramChart } from './StarVisuals';
+import { TrendBadge } from './TrendChart';
 
 interface UkMapProps {
   items: RankedRestaurant[];
@@ -262,6 +263,7 @@ export const UkMap: React.FC<UkMapProps> = ({
                   stars={selectedItem.restaurant.michelin_stars}
                   greenStar={selectedItem.restaurant.green_star}
                 />
+                <TrendBadge trend={selectedItem.trend} showWindow />
               </div>
               <h2 className="drawer-title">{selectedItem.restaurant.name}</h2>
               <div className="drawer-meta">

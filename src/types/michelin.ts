@@ -69,6 +69,51 @@ export interface StarHistogram {
   onePct: number;
 }
 
+export type TrendDirection = 'improving' | 'dipping' | 'steady';
+
+export type TrendWindow = '30d' | '90d' | '180d';
+
+export type TrendFilter = 'all' | TrendDirection;
+
+export type StarTuple = [number, number, number, number, number];
+
+export interface HistoryPayload {
+  meta: {
+    format: string;
+    tuple_order: string[];
+    source: string;
+    note: string;
+  };
+  snapshots: string[]; // ISO dates sorted ascending
+  series: Record<string, Partial<Record<ReviewPlatform, StarTuple[]>>>;
+}
+
+export interface HistoryPoint {
+  date: string;
+  ukDate: string;
+  cumulativeAvg: number;
+  cumulativeTotal: number;
+  cumulativeFivePct: number;
+  periodAvg: number | null;
+  newReviews: number;
+  periodFivePct: number | null;
+}
+
+export interface TrendSummary {
+  window: TrendWindow;
+  direction: TrendDirection;
+  periodRating: number;
+  lifetimeRating: number;
+  momentumDelta: number; // periodRating - lifetimeRating
+  cumulativeDelta: number; // latestAvg - pastAvg
+  fiveStarPctDelta: number; // periodFivePct - lifetimeFivePct
+  newReviews: number;
+  newFiveStar: number;
+  newOneStar: number;
+  fromDate: string;
+  toDate: string;
+}
+
 export interface RankedRestaurant {
   restaurant: Restaurant;
   rank: number;
@@ -77,6 +122,7 @@ export interface RankedRestaurant {
   bayesianScore: number;
   lastUpdated: string;
   platformBreakdown: Partial<Record<ReviewPlatform, ReviewStat>>;
+  trend: TrendSummary;
 }
 
 export type SortOption =
@@ -84,7 +130,9 @@ export type SortOption =
   | 'five_star_count'
   | 'five_star_pct'
   | 'lowest_one_star_pct'
-  | 'total_reviews';
+  | 'total_reviews'
+  | 'biggest_risers'
+  | 'biggest_dippers';
 
 export type ViewMode = 'split' | 'map' | 'leaderboard';
 
@@ -103,6 +151,8 @@ export interface FilterState {
   cuisine: 'all' | string;
   platform: PlatformFilter;
   sortBy: SortOption;
+  trendFilter: TrendFilter;
+  trendWindow: TrendWindow;
   favouritesOnly: boolean;
   syncToMapBounds: boolean;
   bayesianPriorWeight: number;

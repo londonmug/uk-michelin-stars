@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SEED_PATH = resolve(__dirname, '../src/data/seed-data.json');
+const HISTORY_PATH = resolve(__dirname, '../src/data/review-history.json');
 const IMPORT_SCRIPT = resolve(__dirname, './import-data.mjs');
 
 test('seed dataset covers all 205 UK 2026 Michelin venues across all four nations with valid histograms', () => {
@@ -118,4 +119,44 @@ test('CLI import script validates CSV templates cleanly in dry-run mode', () => 
   );
 
   assert.match(out, /Would upsert 2 restaurants and 8 review_stats/);
+});
+
+test('historical snapshot dataset covers all 205 venues monotonically and matches latest seed counts', () => {
+  const seed = JSON.parse(readFileSync(SEED_PATH, 'utf8'));
+  const history = JSON.parse(readFileSync(HISTORY_PATH, 'utf8'));
+
+  assert.ok(history.snapshots.length >= 6, 'Expected at least 6 historical snapshots');
+  assert.equal(Object.keys(history.series).length, seed.restaurants.length);
+
+  const lastIdx = history.snapshots.length - 1;
+  const statMap = new Map(seed.review_stats.map((s) => [`${s.restaurant_id}::${s.platform}`, s]));
+
+  for (const r of seed.restaurants) {
+    const restSeries = history.series[r.id];
+    assert.ok(restSeries, `Missing history series for ${r.id}`);
+    for (const platform of ['google', 'tripadvisor', 'opentable', 'yelp']) {
+      const frames = restSeries[platform];
+      assert.equal(frames.length, history.snapshots.length, `Wrong snapshot count for ${r.id} (${platform})`);
+
+      // Verify monotonic non-decreasing cumulative counts over time
+      for (let i = 1; i < frames.length; i++) {
+        for (let b = 0; b < 5; b++) {
+          assert.ok(
+            frames[i][b] >= frames[i - 1][b],
+            `Non-monotonic snapshot for ${r.id} (${platform}) at index ${i}, bucket ${b}`
+          );
+        }
+      }
+
+      // Final snapshot must match seed-data.json exactly
+      const latest = statMap.get(`${r.id}::${platform}`);
+      assert.deepEqual(frames[lastIdx], [
+        latest.five_star_count,
+        latest.four_star_count,
+        latest.three_star_count,
+        latest.two_star_count,
+        latest.one_star_count,
+      ]);
+    }
+  }
 });

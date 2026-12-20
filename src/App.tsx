@@ -13,14 +13,18 @@ import {
   X,
 } from 'lucide-react';
 import seedDataRaw from './data/seed-data.json';
+import reviewHistoryRaw from './data/review-history.json';
 import type {
   DatasetPayload,
   FilterState,
+  HistoryPayload,
   MapBoundsBox,
   MichelinStarLevel,
   PlatformFilter,
   RankedRestaurant,
   SortOption,
+  TrendFilter,
+  TrendWindow,
   ViewMode,
 } from './types/michelin';
 import { buildRankedRestaurants, formatNumber, formatUkDate } from './utils/ranking';
@@ -29,6 +33,7 @@ import { Leaderboard } from './components/Leaderboard';
 import { RestaurantModal } from './components/RestaurantModal';
 
 const DATASET = seedDataRaw as DatasetPayload;
+const HISTORY = reviewHistoryRaw as unknown as HistoryPayload;
 
 const STORAGE_KEYS = {
   theme: 'uk-michelin-theme',
@@ -43,6 +48,8 @@ const DEFAULT_FILTERS: FilterState = {
   cuisine: 'all',
   platform: 'all',
   sortBy: 'bayesian_score',
+  trendFilter: 'all',
+  trendWindow: '90d',
   favouritesOnly: false,
   syncToMapBounds: false,
   bayesianPriorWeight: 250,
@@ -107,6 +114,7 @@ export const App: React.FC = () => {
       buildRankedRestaurants(
         DATASET.restaurants,
         DATASET.review_stats,
+        HISTORY,
         filters,
         favourites,
         mapBounds
@@ -154,6 +162,7 @@ export const App: React.FC = () => {
     filters.region !== 'all' ||
     filters.cuisine !== 'all' ||
     filters.platform !== 'all' ||
+    filters.trendFilter !== 'all' ||
     filters.favouritesOnly ||
     filters.syncToMapBounds;
 
@@ -348,10 +357,41 @@ export const App: React.FC = () => {
           onChange={(e) => setFilters((f) => ({ ...f, sortBy: e.target.value as SortOption }))}
         >
           <option value="bayesian_score">Sort: Weighted Score (Bayesian)</option>
+          <option value="biggest_risers">Sort: Biggest Risers (Improving)</option>
+          <option value="biggest_dippers">Sort: Biggest Dippers (Declining)</option>
           <option value="five_star_count">Sort: Most 5-Star Reviews</option>
           <option value="five_star_pct">Sort: Highest % 5-Star</option>
           <option value="lowest_one_star_pct">Sort: Lowest % 1-Star</option>
           <option value="total_reviews">Sort: Total Review Volume</option>
+        </select>
+
+        {/* Trend Momentum Filter */}
+        <select
+          className="filter-select"
+          aria-label="Filter by review momentum trend"
+          value={filters.trendFilter}
+          onChange={(e) =>
+            setFilters((f) => ({ ...f, trendFilter: e.target.value as TrendFilter }))
+          }
+        >
+          <option value="all">Trend: All</option>
+          <option value="improving">Trend: Improving ▲</option>
+          <option value="dipping">Trend: Dipping ▼</option>
+          <option value="steady">Trend: Steady •</option>
+        </select>
+
+        {/* Trend Window Selector */}
+        <select
+          className="filter-select"
+          aria-label="Historical trend window"
+          value={filters.trendWindow}
+          onChange={(e) =>
+            setFilters((f) => ({ ...f, trendWindow: e.target.value as TrendWindow }))
+          }
+        >
+          <option value="30d">Window: 30d</option>
+          <option value="90d">Window: 90d</option>
+          <option value="180d">Window: 6m</option>
         </select>
 
         {/* Favourites Chip */}
@@ -495,6 +535,9 @@ export const App: React.FC = () => {
       {/* Full Restaurant Detail Modal */}
       <RestaurantModal
         item={detailItem}
+        history={HISTORY}
+        activePlatform={filters.platform}
+        activeWindow={filters.trendWindow}
         isFavourite={detailItem ? favourites.has(detailItem.restaurant.id) : false}
         onToggleFavourite={handleToggleFavourite}
         onClose={() => setDetailId(null)}

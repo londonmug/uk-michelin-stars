@@ -40,6 +40,24 @@ CREATE INDEX IF NOT EXISTS idx_restaurants_nation_region ON restaurants (nation,
 CREATE INDEX IF NOT EXISTS idx_restaurants_stars ON restaurants (michelin_stars, green_star);
 CREATE INDEX IF NOT EXISTS idx_review_stats_platform ON review_stats (platform);
 
+-- Append-only historical snapshots for momentum & trend tracking (never overwrite prior dates)
+CREATE TABLE IF NOT EXISTS review_stats_history (
+  restaurant_id    TEXT NOT NULL REFERENCES restaurants(id) ON DELETE CASCADE,
+  platform         TEXT NOT NULL CHECK (platform IN ('google', 'tripadvisor', 'opentable', 'yelp')),
+  snapshot_date    DATE NOT NULL,
+  five_star_count  INTEGER NOT NULL DEFAULT 0 CHECK (five_star_count >= 0),
+  four_star_count  INTEGER NOT NULL DEFAULT 0 CHECK (four_star_count >= 0),
+  three_star_count INTEGER NOT NULL DEFAULT 0 CHECK (three_star_count >= 0),
+  two_star_count   INTEGER NOT NULL DEFAULT 0 CHECK (two_star_count >= 0),
+  one_star_count   INTEGER NOT NULL DEFAULT 0 CHECK (one_star_count >= 0),
+  total_reviews    INTEGER NOT NULL DEFAULT 0 CHECK (total_reviews >= 0),
+  average_rating   NUMERIC(3, 2) NOT NULL DEFAULT 0.00 CHECK (average_rating >= 0 AND average_rating <= 5),
+  PRIMARY KEY (restaurant_id, platform, snapshot_date)
+);
+
+CREATE INDEX IF NOT EXISTS idx_review_history_date ON review_stats_history (snapshot_date);
+CREATE INDEX IF NOT EXISTS idx_review_history_rest_date ON review_stats_history (restaurant_id, snapshot_date);
+
 -- Convenience view aggregating all platforms per restaurant
 CREATE VIEW IF NOT EXISTS v_restaurant_review_totals AS
 SELECT

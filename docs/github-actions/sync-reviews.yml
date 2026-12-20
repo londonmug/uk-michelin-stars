@@ -1,0 +1,48 @@
+name: Sync Historical Review Snapshots
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs every Monday at 06:00 UTC once OUTSCRAPER_API_KEY is added to repository secrets
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-reviews:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch latest 1–5★ review histograms and append snapshot
+        env:
+          OUTSCRAPER_API_KEY: ${{ secrets.OUTSCRAPER_API_KEY }}
+        run: npm run sync:reviews
+
+      - name: Verify dataset integrity and build
+        run: |
+          npm run test:ranking
+          npm run build
+
+      - name: Commit and push updated snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet src/data/seed-data.json src/data/review-history.json; then
+            git add src/data/seed-data.json src/data/review-history.json
+            git commit -m "chore(data): append weekly review snapshot ($(date -u +%d/%m/%Y))"
+            git push
+          else
+            echo "No snapshot changes to commit."
+          fi

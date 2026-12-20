@@ -984,6 +984,80 @@ button {
   border: 1px solid var(--border-subtle);
 }
 
+/* Momentum / Trend Pills & Historical Chart */
+.trend-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.trend-improving {
+  background: var(--michelin-green-soft);
+  color: var(--michelin-green);
+}
+
+.trend-dipping {
+  background: var(--michelin-3-soft);
+  color: var(--michelin-3);
+}
+
+.trend-steady {
+  background: var(--bg-elevated);
+  color: var(--ink-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.trend-panel {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.trend-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.trend-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.trend-chart-wrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px 6px;
+}
+
+.trend-chart-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  margin-bottom: 6px;
+}
+
+.trend-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* Histogram Bars */
 .histogram-rows {
   display: flex;

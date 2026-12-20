@@ -3,6 +3,7 @@ import { BarChart3, Heart, MapPin, RotateCcw } from 'lucide-react';
 import type { PlatformFilter, RankedRestaurant, SortOption } from '../types/michelin';
 import { formatNumber, PLATFORM_LABELS } from '../utils/ranking';
 import { MichelinBadge, MiniStackedBar } from './StarVisuals';
+import { TrendBadge } from './TrendChart';
 
 interface LeaderboardProps {
   items: RankedRestaurant[];
@@ -34,6 +35,14 @@ function getHeadlineMetric(
       return { value: `${item.histogram.onePct.toFixed(2)}%`, caption: '1★ Share' };
     case 'total_reviews':
       return { value: formatNumber(item.histogram.total), caption: 'Total Reviews' };
+    case 'biggest_risers':
+    case 'biggest_dippers': {
+      const sign = item.trend.momentumDelta >= 0 ? '+' : '';
+      return {
+        value: `${sign}${item.trend.momentumDelta.toFixed(2)}`,
+        caption: `${item.trend.window === '180d' ? '6m' : item.trend.window} Momentum`,
+      };
+    }
   }
 }
 
@@ -113,6 +122,7 @@ export const Leaderboard: React.FC<LeaderboardProps> = ({
                     </span>
                     <span className="venue-meta-pill">{restaurant.cuisine}</span>
                     <strong style={{ color: 'var(--ink-primary)' }}>{restaurant.price_tier}</strong>
+                    <TrendBadge trend={item.trend} />
                   </div>
 
                   <div className="venue-bar-row">

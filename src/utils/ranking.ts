@@ -1,5 +1,6 @@
 import type {
   FilterState,
+  HistoryPayload,
   MapBoundsBox,
   PlatformFilter,
   RankedRestaurant,
@@ -9,6 +10,7 @@ import type {
   SortOption,
   StarHistogram,
 } from '../types/michelin';
+import { computeTrendSummary } from './history';
 
 export const PLATFORMS: ReviewPlatform[] = ['google', 'tripadvisor', 'opentable', 'yelp'];
 
@@ -155,6 +157,14 @@ export function sortRankedRestaurants(
       case 'total_reviews':
         if (b.histogram.total !== a.histogram.total) return b.histogram.total - a.histogram.total;
         return b.bayesianScore - a.bayesianScore;
+      case 'biggest_risers':
+        if (b.trend.momentumDelta !== a.trend.momentumDelta)
+          return b.trend.momentumDelta - a.trend.momentumDelta;
+        return b.trend.newReviews - a.trend.newReviews;
+      case 'biggest_dippers':
+        if (a.trend.momentumDelta !== b.trend.momentumDelta)
+          return a.trend.momentumDelta - b.trend.momentumDelta;
+        return b.trend.newReviews - a.trend.newReviews;
       default:
         return b.bayesianScore - a.bayesianScore;
     }
@@ -169,6 +179,7 @@ export function sortRankedRestaurants(
 export function buildRankedRestaurants(
   restaurants: Restaurant[],
   reviewStats: ReviewStat[],
+  history: HistoryPayload,
   filters: FilterState,
   favourites: Set<string>,
   mapBounds: MapBoundsBox | null
@@ -239,6 +250,14 @@ export function buildRankedRestaurants(
       globalMean,
       filters.bayesianPriorWeight
     );
+    const trend = computeTrendSummary(
+      history,
+      restaurant.id,
+      filters.platform,
+      filters.trendWindow
+    );
+
+    if (filters.trendFilter !== 'all' && trend.direction !== filters.trendFilter) continue;
 
     matched.push({
       restaurant,
@@ -248,6 +267,7 @@ export function buildRankedRestaurants(
       bayesianScore,
       lastUpdated: latestDate || '2026-12-19',
       platformBreakdown,
+      trend,
     });
   }
 

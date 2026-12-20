@@ -20,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_TARGET = resolve(__dirname, '../src/data/seed-data.json');
+const DEFAULT_HISTORY = resolve(__dirname, '../src/data/review-history.json');
 const VALID_PLATFORMS = new Set(['google', 'tripadvisor', 'opentable', 'yelp']);
 
 function parseArgs(argv) {
@@ -224,8 +225,10 @@ Options:
   --provider     Third-party batch aggregator format (apify | outscraper | dataforseo)
   --platform     Target review platform for --provider exports
   --input        Export file path for --provider mode
-  --out          Output JSON path (defaults to src/data/seed-data.json)
-  --dry-run      Validate and report changes without writing to disk
+  --out            Output JSON path (defaults to src/data/seed-data.json)
+  --append-history Append a dated snapshot to src/data/review-history.json without overwriting prior dates
+  --snapshot-date  Snapshot ISO date (YYYY-MM-DD, defaults to today) for --append-history
+  --dry-run        Validate and report changes without writing to disk
 `);
     process.exit(0);
   }
@@ -351,6 +354,11 @@ Options:
     console.log(
       `[DRY RUN] Would upsert ${restaurantsAdded} restaurants and ${statsAdded} review_stats -> Total: ${nextPayload.restaurants.length} venues, ${nextPayload.review_stats.length} platform records.`
     );
+    if (args['append-history']) {
+      console.log(
+        `[DRY RUN] Would append snapshot ${args['snapshot-date'] || new Date().toISOString().slice(0, 10)} to ${DEFAULT_HISTORY}.`
+      );
+    }
   } else {
     writeFileSync(targetPath, JSON.stringify(nextPayload, null, 2) + '\n', 'utf8');
     console.log(
@@ -359,6 +367,59 @@ Options:
     console.log(
       `  Dataset totals: ${nextPayload.restaurants.length} UK restaurants, ${nextPayload.review_stats.length} review platform records.`
     );
+
+    if (args['append-history']) {
+      const snapDate = String(args['snapshot-date'] || new Date().toISOString().slice(0, 10));
+      const historyPath = args['history-out'] ? resolve(args['history-out']) : DEFAULT_HISTORY;
+      const history = existsSync(historyPath)
+        ? JSON.parse(readFileSync(historyPath, 'utf8'))
+        : {
+            meta: {
+              format: 'compact-tuples-v1',
+              tuple_order: ['five_star', 'four_star', 'three_star', 'two_star', 'one_star'],
+              source: 'live-synced',
+              note: 'Append-only historical snapshots synced via scripts/import-data.mjs',
+            },
+            snapshots: [],
+            series: {},
+          };
+
+      let dateIdx = history.snapshots.indexOf(snapDate);
+      const isNewDate = dateIdx === -1;
+      if (isNewDate) {
+        history.snapshots.push(snapDate);
+        dateIdx = history.snapshots.length - 1;
+      }
+
+      for (const r of nextPayload.restaurants) {
+        if (!history.series[r.id]) history.series[r.id] = {};
+        for (const platform of VALID_PLATFORMS) {
+          const stat = statMap.get(`${r.id}::${platform}`);
+          if (!stat) continue;
+          const tuple = [
+            stat.five_star_count,
+            stat.four_star_count,
+            stat.three_star_count,
+            stat.two_star_count,
+            stat.one_star_count,
+          ];
+          const arr = history.series[r.id][platform] || new Array(dateIdx).fill(tuple);
+          if (isNewDate) {
+            while (arr.length < dateIdx) arr.push(arr[arr.length - 1] || tuple);
+            arr.push(tuple);
+          } else {
+            arr[dateIdx] = tuple;
+          }
+          history.series[r.id][platform] = arr;
+        }
+      }
+
+      history.meta.source = 'live-synced';
+      writeFileSync(historyPath, JSON.stringify(history) + '\n', 'utf8');
+      console.log(
+        `✓ Appended snapshot ${snapDate} (${history.snapshots.length} total snapshots) -> ${historyPath}`
+      );
+    }
   }
 }
 
