@@ -445,7 +445,8 @@ button {
   grid-template-columns: 1fr;
 }
 
-.workspace.mode-leaderboard {
+.workspace.mode-leaderboard,
+.workspace.mode-pricing {
   grid-template-columns: 1fr;
 }
 
@@ -1056,6 +1057,221 @@ button {
   width: 100%;
   height: auto;
   display: block;
+}
+
+/* Pricing Strip on Leaderboard Cards & Map Drawer */
+.pricing-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+}
+
+.pricing-strip strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.pricing-strip-drawer {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  margin: 0 0 12px;
+  justify-content: space-between;
+}
+
+.pricing-sep {
+  color: var(--border-strong);
+}
+
+/* Price Cap Popover Sliders */
+.price-slider-group {
+  margin-bottom: 10px;
+}
+
+.price-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  margin-bottom: 3px;
+  color: var(--ink-secondary);
+}
+
+.price-slider-label strong {
+  font-family: var(--font-mono);
+  color: var(--ink-primary);
+}
+
+/* Modal Benchmark Callout */
+.benchmark-callout {
+  font-size: 0.78rem;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.benchmark-callout.below {
+  background: var(--michelin-green-soft);
+  border-color: transparent;
+  color: var(--michelin-green);
+}
+
+.benchmark-callout.above {
+  background: var(--michelin-2-soft);
+  border-color: transparent;
+  color: var(--michelin-2);
+}
+
+/* Value & Pricing Scatter View */
+.pricing-view {
+  height: 100%;
+  overflow-y: auto;
+  background: var(--bg-page);
+}
+
+.pricing-view-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 22px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.scatter-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.scatter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.scatter-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.scatter-sub {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+}
+
+.axis-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0 10px;
+}
+
+.scatter-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+  margin-bottom: 10px;
+}
+
+.scatter-svg-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.scatter-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.scatter-inspector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-height: 54px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.scatter-inspector-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.scatter-inspector-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+}
+
+.pricing-bottom-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.best-value-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.best-value-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.best-value-row:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-elevated);
+}
+
+.best-value-rank {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--michelin-green);
+  width: 24px;
+  text-align: center;
 }
 
 /* Histogram Bars */

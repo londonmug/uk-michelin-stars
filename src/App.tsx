@@ -7,6 +7,7 @@ import {
   ListOrdered,
   Map as MapIcon,
   Moon,
+  PoundSterling,
   Search,
   SlidersHorizontal,
   Sun,
@@ -28,9 +29,11 @@ import type {
   ViewMode,
 } from './types/michelin';
 import { buildRankedRestaurants, formatNumber, formatUkDate } from './utils/ranking';
+import { computeStarTierBenchmarks, formatGbp } from './utils/pricing';
 import { UkMap } from './components/UkMap';
 import { Leaderboard } from './components/Leaderboard';
 import { RestaurantModal } from './components/RestaurantModal';
+import { ValuePricingView } from './components/ValuePricingView';
 
 const DATASET = seedDataRaw as DatasetPayload;
 const HISTORY = reviewHistoryRaw as unknown as HistoryPayload;
@@ -50,6 +53,9 @@ const DEFAULT_FILTERS: FilterState = {
   sortBy: 'bayesian_score',
   trendFilter: 'all',
   trendWindow: '90d',
+  maxLunchGbp: null,
+  maxDinnerGbp: null,
+  maxWineGbp: null,
   favouritesOnly: false,
   syncToMapBounds: false,
   bayesianPriorWeight: 250,
@@ -85,6 +91,7 @@ export const App: React.FC = () => {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [detailId, setDetailId] = useState<string | null>(null);
   const [bayesianPopoverOpen, setBayesianPopoverOpen] = useState(false);
+  const [priceCapPopoverOpen, setPriceCapPopoverOpen] = useState(false);
   const [mapBounds, setMapBounds] = useState<MapBoundsBox | null>(null);
 
   useEffect(() => {
@@ -108,6 +115,11 @@ export const App: React.FC = () => {
     const set = new Set(DATASET.restaurants.map((r) => r.cuisine));
     return Array.from(set).sort((a, b) => a.localeCompare(b, 'en-GB'));
   }, []);
+
+  const starBenchmarks = useMemo(
+    () => computeStarTierBenchmarks(DATASET.restaurants),
+    []
+  );
 
   const { ranked, globalMean, allMatchedBeforeBounds } = useMemo(
     () =>
@@ -155,6 +167,11 @@ export const App: React.FC = () => {
     setSelectedId(null);
   };
 
+  const activePriceCapCount =
+    (filters.maxLunchGbp !== null ? 1 : 0) +
+    (filters.maxDinnerGbp !== null ? 1 : 0) +
+    (filters.maxWineGbp !== null ? 1 : 0);
+
   const hasActiveFilters =
     filters.search.trim() !== '' ||
     filters.stars !== 'all' ||
@@ -163,6 +180,7 @@ export const App: React.FC = () => {
     filters.cuisine !== 'all' ||
     filters.platform !== 'all' ||
     filters.trendFilter !== 'all' ||
+    activePriceCapCount > 0 ||
     filters.favouritesOnly ||
     filters.syncToMapBounds;
 
@@ -218,6 +236,16 @@ export const App: React.FC = () => {
             >
               <ListOrdered size={14} />
               <span>Leaderboard</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={viewMode === 'pricing'}
+              className={`segmented-btn ${viewMode === 'pricing' ? 'active' : ''}`}
+              onClick={() => setViewMode('pricing')}
+            >
+              <PoundSterling size={14} />
+              <span>Value &amp; Pricing</span>
             </button>
           </div>
 
@@ -357,6 +385,10 @@ export const App: React.FC = () => {
           onChange={(e) => setFilters((f) => ({ ...f, sortBy: e.target.value as SortOption }))}
         >
           <option value="bayesian_score">Sort: Weighted Score (Bayesian)</option>
+          <option value="value_index">Sort: Best Value Index</option>
+          <option value="cheapest_lunch">Sort: Cheapest Lunch (£)</option>
+          <option value="cheapest_dinner">Sort: Cheapest Dinner (£)</option>
+          <option value="cheapest_wine">Sort: Cheapest Bottle of Wine (£)</option>
           <option value="biggest_risers">Sort: Biggest Risers (Improving)</option>
           <option value="biggest_dippers">Sort: Biggest Dippers (Declining)</option>
           <option value="five_star_count">Sort: Most 5-Star Reviews</option>
@@ -405,12 +437,136 @@ export const App: React.FC = () => {
           <span>Favourites{favourites.size > 0 ? ` (${favourites.size})` : ''}</span>
         </button>
 
+        {/* Optional Max-Price Cap Sliders Popover */}
+        <div className="popover-anchor">
+          <button
+            type="button"
+            className={`btn btn-sm ${activePriceCapCount > 0 ? 'btn-primary' : ''}`}
+            onClick={() => {
+              setPriceCapPopoverOpen((o) => !o);
+              setBayesianPopoverOpen(false);
+            }}
+            aria-expanded={priceCapPopoverOpen}
+            title="Filter by maximum lunch, dinner, or wine cost"
+          >
+            <PoundSterling size={13} />
+            <span>Price Cap{activePriceCapCount > 0 ? ` (${activePriceCapCount})` : ''}</span>
+          </button>
+
+          {priceCapPopoverOpen && (
+            <div className="bayesian-popover" role="dialog" aria-label="Maximum price filters">
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginBottom: 8,
+                }}
+              >
+                <h4 style={{ margin: 0 }}>Maximum Price Filters (GBP)</h4>
+                <button
+                  type="button"
+                  className="search-clear"
+                  style={{ position: 'static' }}
+                  onClick={() => setPriceCapPopoverOpen(false)}
+                  aria-label="Close price cap filters"
+                >
+                  <X size={14} />
+                </button>
+              </div>
+
+              <div className="price-slider-group">
+                <label htmlFor="max-lunch-slider" className="price-slider-label">
+                  <span>Max Lunch</span>
+                  <strong>{filters.maxLunchGbp !== null ? formatGbp(filters.maxLunchGbp) : 'Any'}</strong>
+                </label>
+                <input
+                  id="max-lunch-slider"
+                  type="range"
+                  min={35}
+                  max={350}
+                  step={5}
+                  value={filters.maxLunchGbp ?? 350}
+                  onChange={(e) => {
+                    const v = Number(e.target.value);
+                    setFilters((f) => ({ ...f, maxLunchGbp: v >= 350 ? null : v }));
+                  }}
+                  style={{ width: '100%' }}
+                />
+              </div>
+
+              <div className="price-slider-group">
+                <label htmlFor="max-dinner-slider" className="price-slider-label">
+                  <span>Max Dinner</span>
+                  <strong>
+                    {filters.maxDinnerGbp !== null ? formatGbp(filters.maxDinnerGbp) : 'Any'}
+                  </strong>
+                </label>
+                <input
+                  id="max-dinner-slider"
+                  type="range"
+                  min={60}
+                  max={425}
+                  step={5}
+                  value={filters.maxDinnerGbp ?? 425}
+                  onChange={(e) => {
+                    const v = Number(e.target.value);
+                    setFilters((f) => ({ ...f, maxDinnerGbp: v >= 425 ? null : v }));
+                  }}
+                  style={{ width: '100%' }}
+                />
+              </div>
+
+              <div className="price-slider-group">
+                <label htmlFor="max-wine-slider" className="price-slider-label">
+                  <span>Max Cheapest 750ml Wine</span>
+                  <strong>{filters.maxWineGbp !== null ? formatGbp(filters.maxWineGbp) : 'Any'}</strong>
+                </label>
+                <input
+                  id="max-wine-slider"
+                  type="range"
+                  min={30}
+                  max={150}
+                  step={2}
+                  value={filters.maxWineGbp ?? 150}
+                  onChange={(e) => {
+                    const v = Number(e.target.value);
+                    setFilters((f) => ({ ...f, maxWineGbp: v >= 150 ? null : v }));
+                  }}
+                  style={{ width: '100%' }}
+                />
+              </div>
+
+              {activePriceCapCount > 0 && (
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  style={{ width: '100%', marginTop: 6 }}
+                  onClick={() =>
+                    setFilters((f) => ({
+                      ...f,
+                      maxLunchGbp: null,
+                      maxDinnerGbp: null,
+                      maxWineGbp: null,
+                    }))
+                  }
+                >
+                  Reset Price Caps
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+
         {/* Configurable Bayesian Weight Popover */}
         <div className="popover-anchor">
           <button
             type="button"
             className="btn btn-sm"
-            onClick={() => setBayesianPopoverOpen((o) => !o)}
+            onClick={() => {
+              setBayesianPopoverOpen((o) => !o);
+              setPriceCapPopoverOpen(false);
+            }}
             aria-expanded={bayesianPopoverOpen}
             title="Configure Bayesian prior weighting"
           >
@@ -493,42 +649,53 @@ export const App: React.FC = () => {
         )}
       </div>
 
-      {/* Synchronised Map & Leaderboard Workspace */}
+      {/* Synchronised Map, Leaderboard & Value/Pricing Workspace */}
       <main className={`workspace mode-${viewMode}`}>
-        {viewMode !== 'leaderboard' && (
-          <UkMap
-            items={mapItems}
-            selectedId={selectedId}
-            onSelect={setSelectedId}
-            onOpenDetail={(item) => setDetailId(item.restaurant.id)}
-            favourites={favourites}
-            onToggleFavourite={handleToggleFavourite}
-            theme={theme}
-            platform={filters.platform}
-            syncToMapBounds={filters.syncToMapBounds}
-            onToggleSyncToMapBounds={() =>
-              setFilters((f) => ({ ...f, syncToMapBounds: !f.syncToMapBounds }))
-            }
-            onBoundsChange={setMapBounds}
-            layoutKey={viewMode}
-          />
-        )}
-
-        {viewMode !== 'map' && (
-          <Leaderboard
+        {viewMode === 'pricing' ? (
+          <ValuePricingView
             items={ranked}
-            totalDatasetCount={DATASET.restaurants.length}
-            selectedId={selectedId}
-            sortBy={filters.sortBy}
+            benchmarks={starBenchmarks}
             platform={filters.platform}
-            globalMean={globalMean}
-            bayesianPriorWeight={filters.bayesianPriorWeight}
-            favourites={favourites}
-            onSelect={handleSelectFromLeaderboard}
             onOpenDetail={(item) => setDetailId(item.restaurant.id)}
-            onToggleFavourite={handleToggleFavourite}
-            onResetFilters={handleResetFilters}
           />
+        ) : (
+          <>
+            {viewMode !== 'leaderboard' && (
+              <UkMap
+                items={mapItems}
+                selectedId={selectedId}
+                onSelect={setSelectedId}
+                onOpenDetail={(item) => setDetailId(item.restaurant.id)}
+                favourites={favourites}
+                onToggleFavourite={handleToggleFavourite}
+                theme={theme}
+                platform={filters.platform}
+                syncToMapBounds={filters.syncToMapBounds}
+                onToggleSyncToMapBounds={() =>
+                  setFilters((f) => ({ ...f, syncToMapBounds: !f.syncToMapBounds }))
+                }
+                onBoundsChange={setMapBounds}
+                layoutKey={viewMode}
+              />
+            )}
+
+            {viewMode !== 'map' && (
+              <Leaderboard
+                items={ranked}
+                totalDatasetCount={DATASET.restaurants.length}
+                selectedId={selectedId}
+                sortBy={filters.sortBy}
+                platform={filters.platform}
+                globalMean={globalMean}
+                bayesianPriorWeight={filters.bayesianPriorWeight}
+                favourites={favourites}
+                onSelect={handleSelectFromLeaderboard}
+                onOpenDetail={(item) => setDetailId(item.restaurant.id)}
+                onToggleFavourite={handleToggleFavourite}
+                onResetFilters={handleResetFilters}
+              />
+            )}
+          </>
         )}
       </main>
 
@@ -536,6 +703,7 @@ export const App: React.FC = () => {
       <RestaurantModal
         item={detailItem}
         history={HISTORY}
+        benchmarks={starBenchmarks}
         activePlatform={filters.platform}
         activeWindow={filters.trendWindow}
         isFavourite={detailItem ? favourites.has(detailItem.restaurant.id) : false}

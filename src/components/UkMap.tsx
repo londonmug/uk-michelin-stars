@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import type { MapBoundsBox, PlatformFilter, RankedRestaurant } from '../types/michelin';
 import { formatNumber, PLATFORM_LABELS } from '../utils/ranking';
+import { formatGbp } from '../utils/pricing';
 import { MichelinBadge, StarHistogramChart } from './StarVisuals';
 import { TrendBadge } from './TrendChart';
 
@@ -293,6 +294,40 @@ export const UkMap: React.FC<UkMapProps> = ({
           {selectedItem.restaurant.summary && (
             <p className="drawer-summary">{selectedItem.restaurant.summary}</p>
           )}
+
+          <div className="pricing-strip pricing-strip-drawer" aria-label="Indicative pricing">
+            <span
+              title={
+                selectedItem.restaurant.avg_lunch_gbp === null
+                  ? 'No lunch service (dinner only)'
+                  : `Average lunch per person: ${formatGbp(selectedItem.restaurant.avg_lunch_gbp)}`
+              }
+            >
+              Lunch: <strong>{formatGbp(selectedItem.restaurant.avg_lunch_gbp)}</strong>
+            </span>
+            <span className="pricing-sep">|</span>
+            <span
+              title={
+                selectedItem.restaurant.avg_dinner_gbp === null
+                  ? 'Dinner pricing unavailable'
+                  : `Average dinner per person: ${formatGbp(selectedItem.restaurant.avg_dinner_gbp)}`
+              }
+            >
+              Dinner: <strong>{formatGbp(selectedItem.restaurant.avg_dinner_gbp)}</strong>
+            </span>
+            <span className="pricing-sep">|</span>
+            <span
+              title={
+                selectedItem.restaurant.cheapest_wine_750ml_gbp === null
+                  ? 'Wine list price not published online'
+                  : `Cheapest 750ml bottle: ${formatGbp(
+                      selectedItem.restaurant.cheapest_wine_750ml_gbp
+                    )}`
+              }
+            >
+              Wine: <strong>{formatGbp(selectedItem.restaurant.cheapest_wine_750ml_gbp)}</strong>
+            </span>
+          </div>
 
           <div className="drawer-kpis">
             <div className="kpi-box">

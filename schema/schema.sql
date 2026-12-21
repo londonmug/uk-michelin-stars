@@ -17,9 +17,14 @@ CREATE TABLE IF NOT EXISTS restaurants (
   price_tier      TEXT NOT NULL CHECK (price_tier IN ('££', '£££', '££££')),
   website_url     TEXT NOT NULL,
   michelin_url    TEXT NOT NULL,
-  google_maps_url TEXT NOT NULL,
-  tripadvisor_url TEXT NOT NULL,
-  summary         TEXT DEFAULT ''
+  google_maps_url         TEXT NOT NULL,
+  tripadvisor_url         TEXT NOT NULL,
+  summary                 TEXT DEFAULT '',
+  avg_lunch_gbp           NUMERIC(7, 2),
+  avg_dinner_gbp          NUMERIC(7, 2),
+  cheapest_wine_750ml_gbp NUMERIC(7, 2),
+  pricing_notes           TEXT DEFAULT '',
+  pricing_last_updated    TEXT DEFAULT ''
 );
 
 CREATE TABLE IF NOT EXISTS review_stats (

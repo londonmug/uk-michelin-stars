@@ -2,6 +2,7 @@ import React from 'react';
 import { BarChart3, Heart, MapPin, RotateCcw } from 'lucide-react';
 import type { PlatformFilter, RankedRestaurant, SortOption } from '../types/michelin';
 import { formatNumber, PLATFORM_LABELS } from '../utils/ranking';
+import { formatGbp } from '../utils/pricing';
 import { MichelinBadge, MiniStackedBar } from './StarVisuals';
 import { TrendBadge } from './TrendChart';
 
@@ -43,6 +44,20 @@ function getHeadlineMetric(
         caption: `${item.trend.window === '180d' ? '6m' : item.trend.window} Momentum`,
       };
     }
+    case 'value_index':
+      return {
+        value: item.valueIndex !== null ? item.valueIndex.toFixed(1) : '—',
+        caption: 'Value Index',
+      };
+    case 'cheapest_lunch':
+      return { value: formatGbp(item.restaurant.avg_lunch_gbp), caption: 'Avg Lunch' };
+    case 'cheapest_dinner':
+      return { value: formatGbp(item.restaurant.avg_dinner_gbp), caption: 'Avg Dinner' };
+    case 'cheapest_wine':
+      return {
+        value: formatGbp(item.restaurant.cheapest_wine_750ml_gbp),
+        caption: 'Cheapest Wine',
+      };
   }
 }
 
@@ -123,6 +138,38 @@ export const Leaderboard: React.FC<LeaderboardProps> = ({
                     <span className="venue-meta-pill">{restaurant.cuisine}</span>
                     <strong style={{ color: 'var(--ink-primary)' }}>{restaurant.price_tier}</strong>
                     <TrendBadge trend={item.trend} />
+                  </div>
+
+                  <div className="pricing-strip" aria-label="Indicative pricing">
+                    <span
+                      title={
+                        restaurant.avg_lunch_gbp === null
+                          ? 'No lunch service (dinner only)'
+                          : `Average lunch per person: ${formatGbp(restaurant.avg_lunch_gbp)}`
+                      }
+                    >
+                      Lunch: <strong>{formatGbp(restaurant.avg_lunch_gbp)}</strong>
+                    </span>
+                    <span className="pricing-sep">|</span>
+                    <span
+                      title={
+                        restaurant.avg_dinner_gbp === null
+                          ? 'Dinner pricing unavailable'
+                          : `Average dinner per person: ${formatGbp(restaurant.avg_dinner_gbp)}`
+                      }
+                    >
+                      Dinner: <strong>{formatGbp(restaurant.avg_dinner_gbp)}</strong>
+                    </span>
+                    <span className="pricing-sep">|</span>
+                    <span
+                      title={
+                        restaurant.cheapest_wine_750ml_gbp === null
+                          ? 'Wine list price not published online'
+                          : `Cheapest 750ml bottle: ${formatGbp(restaurant.cheapest_wine_750ml_gbp)}`
+                      }
+                    >
+                      Wine: <strong>{formatGbp(restaurant.cheapest_wine_750ml_gbp)}</strong>
+                    </span>
                   </div>
 
                   <div className="venue-bar-row">

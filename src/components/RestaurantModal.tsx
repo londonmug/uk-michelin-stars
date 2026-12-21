@@ -10,9 +10,11 @@ import {
 } from 'lucide-react';
 import type {
   HistoryPayload,
+  MichelinStarLevel,
   PlatformFilter,
   RankedRestaurant,
   ReviewStat,
+  StarTierBenchmarks,
   TrendWindow,
 } from '../types/michelin';
 import {
@@ -24,12 +26,14 @@ import {
   PLATFORM_LABELS,
   PLATFORMS,
 } from '../utils/ranking';
+import { formatGbp, getDinnerForTwoWithWine } from '../utils/pricing';
 import { MichelinBadge, PlatformStackedChart, StarHistogramChart } from './StarVisuals';
 import { HistoricalTrendPanel } from './TrendChart';
 
 interface RestaurantModalProps {
   item: RankedRestaurant | null;
   history: HistoryPayload;
+  benchmarks: Record<MichelinStarLevel, StarTierBenchmarks>;
   activePlatform: PlatformFilter;
   activeWindow: TrendWindow;
   isFavourite: boolean;
@@ -40,6 +44,7 @@ interface RestaurantModalProps {
 export const RestaurantModal: React.FC<RestaurantModalProps> = ({
   item,
   history,
+  benchmarks,
   activePlatform,
   activeWindow,
   isFavourite,
@@ -61,6 +66,24 @@ export const RestaurantModal: React.FC<RestaurantModalProps> = ({
   const allStats = Object.values(platformBreakdown).filter(Boolean) as ReviewStat[];
   const combinedHistogram = computeHistogram(allStats);
   const combinedAvg = computeAverageFromHistogram(combinedHistogram);
+  const dinnerForTwo = getDinnerForTwoWithWine(restaurant);
+  const tierBench = benchmarks[restaurant.michelin_stars];
+  const tierLabel = `${restaurant.michelin_stars}-Star`;
+
+  const dinnerDiffPct =
+    restaurant.avg_dinner_gbp !== null && tierBench.avgDinner > 0
+      ? Math.round(((restaurant.avg_dinner_gbp - tierBench.avgDinner) / tierBench.avgDinner) * 100)
+      : null;
+  const lunchDiffPct =
+    restaurant.avg_lunch_gbp !== null && tierBench.avgLunch > 0
+      ? Math.round(((restaurant.avg_lunch_gbp - tierBench.avgLunch) / tierBench.avgLunch) * 100)
+      : null;
+  const wineDiffPct =
+    restaurant.cheapest_wine_750ml_gbp !== null && tierBench.avgWine > 0
+      ? Math.round(
+          ((restaurant.cheapest_wine_750ml_gbp - tierBench.avgWine) / tierBench.avgWine) * 100
+        )
+      : null;
 
   return (
     <div
@@ -199,6 +222,129 @@ export const RestaurantModal: React.FC<RestaurantModalProps> = ({
             <span className="kpi-value">
               {combinedHistogram.fivePct.toFixed(1)}% / {combinedHistogram.onePct.toFixed(1)}%
             </span>
+          </div>
+        </div>
+
+        {/* Pricing & Value Section */}
+        <div className="modal-section">
+          <div className="trend-panel">
+            <div className="trend-panel-header" style={{ marginBottom: 10 }}>
+              <h3 className="modal-section-title" style={{ margin: 0 }}>
+                Pricing &amp; Value (GBP)
+              </h3>
+              {restaurant.pricing_last_updated && (
+                <span className="badge badge-neutral">
+                  Pricing updated: {formatUkDate(restaurant.pricing_last_updated)}
+                </span>
+              )}
+            </div>
+
+            <div
+              className="drawer-kpis"
+              style={{
+                marginBottom: 10,
+                gridTemplateColumns: 'repeat(auto-fit, minmax(135px, 1fr))',
+              }}
+            >
+              <div
+                className="kpi-box"
+                title={
+                  restaurant.avg_lunch_gbp === null
+                    ? 'No lunch service (dinner only)'
+                    : undefined
+                }
+              >
+                <span className="kpi-label">Average Lunch</span>
+                <span className="kpi-value">{formatGbp(restaurant.avg_lunch_gbp)}</span>
+                {restaurant.avg_lunch_gbp === null && (
+                  <span style={{ fontSize: '0.68rem', color: 'var(--ink-muted)', display: 'block' }}>
+                    No lunch service
+                  </span>
+                )}
+              </div>
+              <div className="kpi-box">
+                <span className="kpi-label">Average Dinner</span>
+                <span className="kpi-value">{formatGbp(restaurant.avg_dinner_gbp)}</span>
+              </div>
+              <div
+                className="kpi-box"
+                title={
+                  restaurant.cheapest_wine_750ml_gbp === null
+                    ? 'Wine list price not published online'
+                    : undefined
+                }
+              >
+                <span className="kpi-label">Cheapest 750ml Wine</span>
+                <span className="kpi-value">
+                  {formatGbp(restaurant.cheapest_wine_750ml_gbp)}
+                </span>
+                {restaurant.cheapest_wine_750ml_gbp === null && (
+                  <span style={{ fontSize: '0.68rem', color: 'var(--ink-muted)', display: 'block' }}>
+                    Not published
+                  </span>
+                )}
+              </div>
+              <div className="kpi-box">
+                <span className="kpi-label">Dinner for 2 + Wine</span>
+                <span className="kpi-value">{formatGbp(dinnerForTwo)}</span>
+              </div>
+            </div>
+
+            {dinnerDiffPct !== null && (
+              <div
+                className={`benchmark-callout ${
+                  dinnerDiffPct <= -5 ? 'below' : dinnerDiffPct >= 10 ? 'above' : 'neutral'
+                }`}
+              >
+                <strong>UK {tierLabel} Benchmark:</strong>{' '}
+                {dinnerDiffPct === 0
+                  ? `Dinner matches the UK ${tierLabel} average of ${formatGbp(tierBench.avgDinner)}`
+                  : dinnerDiffPct < 0
+                  ? `Dinner is ${Math.abs(dinnerDiffPct)}% below the UK ${tierLabel} average of ${formatGbp(
+                      tierBench.avgDinner
+                    )}`
+                  : `Dinner is ${dinnerDiffPct}% above the UK ${tierLabel} average of ${formatGbp(
+                      tierBench.avgDinner
+                    )}`}
+                {lunchDiffPct !== null && (
+                  <>
+                    {' '}
+                    · Lunch is{' '}
+                    {lunchDiffPct === 0
+                      ? `in line with`
+                      : lunchDiffPct < 0
+                      ? `${Math.abs(lunchDiffPct)}% below`
+                      : `${lunchDiffPct}% above`}{' '}
+                    the {tierLabel} average ({formatGbp(tierBench.avgLunch)})
+                  </>
+                )}
+                {wineDiffPct !== null && (
+                  <>
+                    {' '}
+                    · Entry bottle is{' '}
+                    {wineDiffPct === 0
+                      ? `at`
+                      : wineDiffPct < 0
+                      ? `${Math.abs(wineDiffPct)}% below`
+                      : `${wineDiffPct}% above`}{' '}
+                    the {tierLabel} average ({formatGbp(tierBench.avgWine)})
+                  </>
+                )}
+                .
+              </div>
+            )}
+
+            {restaurant.pricing_notes && (
+              <p style={{ margin: '8px 0 0', fontSize: '0.78rem', color: 'var(--ink-primary)' }}>
+                <strong>Menu notes:</strong> {restaurant.pricing_notes}
+              </p>
+            )}
+
+            <p style={{ margin: '6px 0 0', fontSize: '0.71rem', color: 'var(--ink-muted)' }}>
+              Indicative per-person menu prices excluding discretionary service charge unless
+              stated. Wine reflects the cheapest full 750ml bottle (excluding half-bottles and
+              carafes).
+            </p>
           </div>
         </div>
 

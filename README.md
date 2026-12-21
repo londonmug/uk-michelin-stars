@@ -9,11 +9,13 @@ An editorial web application mapping Michelin-starred restaurants across the Uni
   - Clicking any pin opens a summary drawer showing Michelin distinction, location, cuisine, price tier (`££`–`££££`), weighted score, raw average, and a visual 1–5 star distribution chart.
   - Automatic light/dark map tiles synchronised with the editorial light/dark theme toggle.
 - **Synchronised Ranking & Leaderboard**
-  - Toggle seamlessly between **Split**, **Map**, and **Leaderboard** views.
+  - Toggle seamlessly between **Split**, **Map**, **Leaderboard**, and **Value & Pricing** views.
+  - **Value & Pricing Scatter Plot:** Interactive Price vs. Rating chart comparing *Average Lunch (£)*, *Average Dinner (£)*, *Cheapest 750ml Wine (£)*, or *Dinner for Two + Cheapest Bottle (£)* against Bayesian or Raw ratings with live median lines and a **Best Value** quadrant.
   - **Configurable Bayesian Weighted Ranking:** $\text{Score} = \frac{v}{v + m} R + \frac{m}{v + m} C$, with live prior-weight (`m`) slider so high-volume dining rooms and intimate venues compare fairly.
-  - Sort by **Weighted Score (Bayesian)**, **Biggest Risers (Improving)**, **Biggest Dippers (Declining)**, **Most 5-Star Reviews**, **Highest % 5-Star**, **Lowest % 1-Star**, or **Total Review Volume**.
-  - Filter by **Michelin Star Level**, **Green Star**, **UK Nation / Region**, **Cuisine**, **Review Platform** (*All Combined, Google, TripAdvisor, OpenTable, Yelp*), **Momentum Trend** (*Improving / Dipping / Steady* over `30d`, `90d`, or `6m`), **Favourites**, or **Visible Map Area**.
+  - Sort by **Weighted Score (Bayesian)**, **Best Value Index**, **Cheapest Lunch / Dinner / Wine (£)**, **Biggest Risers (Improving)**, **Biggest Dippers (Declining)**, **Most 5-Star Reviews**, **Highest % 5-Star**, **Lowest % 1-Star**, or **Total Review Volume**.
+  - Filter by **Michelin Star Level**, **Green Star**, **UK Nation / Region**, **Cuisine**, **Review Platform** (*All Combined, Google, TripAdvisor, OpenTable, Yelp*), **Momentum Trend** (*Improving / Dipping / Steady* over `30d`, `90d`, or `6m`), **Max Price Caps** (Lunch, Dinner, Wine), **Favourites**, or **Visible Map Area**.
 - **Restaurant Detail Modal**
+  - **Pricing & Value Benchmarks:** Average Lunch, Average Dinner, Cheapest 750ml Wine, Dinner for Two + Wine, menu notes, and percentage benchmark vs. the UK average for the same Michelin star tier.
   - **Historical Review Momentum Chart:** Interactive dual-line chart comparing monthly newly-added review ratings against the cumulative lifetime baseline across platforms (`30d` / `90d` / `6m`).
   - Full 5, 4, 3, 2, and 1-star breakdown per platform shown as a stacked horizontal bar chart and comparison table.
   - Direct links to the restaurant’s website, Michelin Guide listing, Google Maps, and TripAdvisor, with UK-formatted sync date stamps (e.g. `19/12/2026`).

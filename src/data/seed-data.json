@@ -25,7 +25,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=64%20Goodge%20Street%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=64%20Goodge%20Street%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=64%20Goodge%20Street%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "1890-by-gordon-ramsay",
@@ -45,7 +50,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=1890%20by%20Gordon%20Ramsay%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1890%20by%20Gordon%20Ramsay%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=1890%20by%20Gordon%20Ramsay%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "a-wong",
@@ -65,7 +75,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=A.%20Wong%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A.%20Wong%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=A.%20Wong%20London",
-      "summary": "Two-Michelin-starred chinese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred chinese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 95,
+      "avg_dinner_gbp": 210,
+      "cheapest_wine_750ml_gbp": 68,
+      "pricing_notes": "Dim sum lunch average; Collections of China dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "akoko",
@@ -85,7 +100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Akoko%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Akoko%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Akoko%20London",
-      "summary": "One-Michelin-starred west african restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred west african restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "alain-ducasse-at-the-dorchester",
@@ -105,7 +125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/alain-ducasse-at-the-dorchester",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alain+Ducasse+at+The+Dorchester",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Alain+Ducasse+at+The+Dorchester",
-      "summary": "Contemporary French haute cuisine served with theatrical precision in a luminous Park Lane dining room."
+      "summary": "Contemporary French haute cuisine served with theatrical precision in a luminous Park Lane dining room.",
+      "avg_lunch_gbp": 155,
+      "avg_dinner_gbp": 245,
+      "cheapest_wine_750ml_gbp": 110,
+      "pricing_notes": "3-course set lunch; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "alex-dilling-at-hotel-cafe-royal",
@@ -125,7 +150,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Alex%20Dilling%20at%20Hotel%20Caf%C3%A9%20Royal%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alex%20Dilling%20at%20Hotel%20Caf%C3%A9%20Royal%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Alex%20Dilling%20at%20Hotel%20Caf%C3%A9%20Royal%20London",
-      "summary": "Two-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 125,
+      "avg_dinner_gbp": 195,
+      "cheapest_wine_750ml_gbp": 88,
+      "pricing_notes": "3-course set lunch; 6-course tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "amaya",
@@ -145,7 +175,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Amaya%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amaya%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Amaya%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ambassadors-clubhouse",
@@ -165,7 +200,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Ambassadors%20Clubhouse%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ambassadors%20Clubhouse%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ambassadors%20Clubhouse%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "angler",
@@ -185,7 +225,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Angler%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Angler%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Angler%20London",
-      "summary": "One-Michelin-starred seafood restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred seafood restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "anglothai",
@@ -205,7 +250,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=AngloThai%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AngloThai%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=AngloThai%20London",
-      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 76,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "aulis",
@@ -225,7 +275,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Aulis%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aulis%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Aulis%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 185,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Dinner only — 12-seat chef’s table; pairing focus",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "behind",
@@ -245,7 +300,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Behind%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Behind%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Behind%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 128,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Dinner only — 18-seat seafood tasting counter",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "benares",
@@ -265,7 +325,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Benares%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Benares%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Benares%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 54,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "bonheur-by-matt-abe",
@@ -285,7 +350,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/bonheur-by-matt-abe",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bonheur+by+Matt+Abe+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Bonheur+by+Matt+Abe+London",
-      "summary": "Matt Abé’s acclaimed debut inside the storied former Le Gavroche space in Mayfair, entering the 2026 guide straight at Two Stars."
+      "summary": "Matt Abé’s acclaimed debut inside the storied former Le Gavroche space in Mayfair, entering the 2026 guide straight at Two Stars.",
+      "avg_lunch_gbp": 145,
+      "avg_dinner_gbp": 225,
+      "cheapest_wine_750ml_gbp": 92,
+      "pricing_notes": "3-course set lunch; full tasting menu at dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "brat",
@@ -305,7 +375,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/brat",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brat+Redchurch+Street+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Brat+London",
-      "summary": "Tomos Parry’s Basque-inspired wood-fire grill above Redchurch Street, celebrated for whole turbot and smoked bread."
+      "summary": "Tomos Parry’s Basque-inspired wood-fire grill above Redchurch Street, celebrated for whole turbot and smoked bread.",
+      "avg_lunch_gbp": 68,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Sharing wood-fire plates average per person",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "brooklands",
@@ -325,7 +400,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Brooklands%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Brooklands%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Brooklands%20London",
-      "summary": "Two-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 115,
+      "avg_dinner_gbp": 195,
+      "cheapest_wine_750ml_gbp": 86,
+      "pricing_notes": "Set lunch Wed–Sat; tasting menu at dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "caractere",
@@ -345,7 +425,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Caract%C3%A8re%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Caract%C3%A8re%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Caract%C3%A8re%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "casa-fofo",
@@ -365,7 +450,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Casa%20Fofo%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Casa%20Fofo%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Casa%20Fofo%20London",
-      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "chez-bruce",
@@ -385,7 +475,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Chez%20Bruce%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez%20Bruce%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Chez%20Bruce%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 55,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "3-course fixed-price lunch & dinner menus",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "chishuru",
@@ -405,7 +500,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Chishuru%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chishuru%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Chishuru%20London",
-      "summary": "One-Michelin-starred west african restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred west african restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "core-by-clare-smyth",
@@ -425,7 +525,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/core-by-clare-smyth",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Core+by+Clare+Smyth+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Core+by+Clare+Smyth+London",
-      "summary": "Clare Smyth’s refined Notting Hill flagship celebrating British farmers, growers, and understated elegance."
+      "summary": "Clare Smyth’s refined Notting Hill flagship celebrating British farmers, growers, and understated elegance.",
+      "avg_lunch_gbp": 175,
+      "avg_dinner_gbp": 235,
+      "cheapest_wine_750ml_gbp": 95,
+      "pricing_notes": "3-course lunch Thu–Sun; 7-course tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "corenucopia-by-clare-smyth",
@@ -445,7 +550,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/corenucopia",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Corenucopia+Holbein+Place+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Corenucopia+London",
-      "summary": "Clare Smyth’s polished Chelsea luxury bistro celebrating classic British dishes with three-star discipline; new One Star for 2026."
+      "summary": "Clare Smyth’s polished Chelsea luxury bistro celebrating classic British dishes with three-star discipline; new One Star for 2026.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "3-course luxury bistro à la carte average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "cornus",
@@ -465,7 +575,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Cornus%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cornus%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Cornus%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "cycene",
@@ -485,7 +600,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Cycene%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cycene%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Cycene%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 195,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Dinner only — 10-course tasting; curated list on request",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "da-terra",
@@ -505,7 +625,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/da-terra",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Da+Terra+Bethnal+Green",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Da+Terra+London",
-      "summary": "Rafael Cagali’s intimate East London dining room uniting Brazilian and Italian heritage through surprise tasting menus."
+      "summary": "Rafael Cagali’s intimate East London dining room uniting Brazilian and Italian heritage through surprise tasting menus.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 215,
+      "cheapest_wine_750ml_gbp": 72,
+      "pricing_notes": "Dinner tasting menu only (Sat lunch occasionally)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "dining-room-at-the-goring",
@@ -525,7 +650,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Dining%20Room%20at%20the%20Goring%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dining%20Room%20at%20the%20Goring%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Dining%20Room%20at%20the%20Goring%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 96,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "dinner-by-heston-blumenthal",
@@ -545,7 +675,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Dinner%20by%20Heston%20Blumenthal%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dinner%20by%20Heston%20Blumenthal%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Dinner%20by%20Heston%20Blumenthal%20London",
-      "summary": "Two-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 98,
+      "avg_dinner_gbp": 155,
+      "cheapest_wine_750ml_gbp": 75,
+      "pricing_notes": "3-course à la carte average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "dorian",
@@ -565,7 +700,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Dorian%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dorian%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Dorian%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "dysart-petersham",
@@ -585,7 +725,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Dysart%20Petersham%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dysart%20Petersham%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Dysart%20Petersham%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "elystan-street",
@@ -605,7 +750,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Elystan%20Street%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Elystan%20Street%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Elystan%20Street%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 62,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Set lunch Tue–Fri; 3-course dinner average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "endo-at-the-rotunda",
@@ -625,7 +775,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Endo%20at%20the%20Rotunda%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Endo%20at%20the%20Rotunda%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Endo%20at%20the%20Rotunda%20London",
-      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 215,
+      "avg_dinner_gbp": 295,
+      "cheapest_wine_750ml_gbp": 95,
+      "pricing_notes": "Omakase sushi counter (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "evelyn-s-table",
@@ -645,7 +800,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Evelyn's%20Table%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Evelyn's%20Table%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Evelyn's%20Table%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 55,
+      "pricing_notes": "Dinner only — 12-seat basement counter",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "frog-by-adam-handling",
@@ -665,7 +825,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Frog%20by%20Adam%20Handling%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Frog%20by%20Adam%20Handling%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Frog%20by%20Adam%20Handling%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "galvin-la-chapelle",
@@ -685,7 +850,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Galvin%20La%20Chapelle%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Galvin%20La%20Chapelle%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Galvin%20La%20Chapelle%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "gymkhana",
@@ -705,7 +875,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/gymkhana",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gymkhana+Mayfair+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Gymkhana+London",
-      "summary": "Classic Indian gymkhana club glamour in Mayfair with tandoor-roasted game, richly spiced biryanis, and punchy cocktails."
+      "summary": "Classic Indian gymkhana club glamour in Mayfair with tandoor-roasted game, richly spiced biryanis, and punchy cocktails.",
+      "avg_lunch_gbp": 62,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "3-course set lunch; à la carte dinner average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "helene-darroze-at-the-connaught",
@@ -725,7 +900,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/helene-darroze-at-the-connaught",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Helene+Darroze+at+The+Connaught",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Helene+Darroze+at+The+Connaught",
-      "summary": "Personal, produce-led tasting menus inside Mayfair’s iconic Connaught hotel, drawing on south-west France and Britain."
+      "summary": "Personal, produce-led tasting menus inside Mayfair’s iconic Connaught hotel, drawing on south-west France and Britain.",
+      "avg_lunch_gbp": 175,
+      "avg_dinner_gbp": 235,
+      "cheapest_wine_750ml_gbp": 115,
+      "pricing_notes": "5-course lunch; 7-course Taste of Hélène dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "hide",
@@ -745,7 +925,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=HIDE%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=HIDE%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=HIDE%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 98,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "humble-chicken",
@@ -765,7 +950,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/humble-chicken",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Humble+Chicken+Frith+Street+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Humble+Chicken+London",
-      "summary": "Angelo Sato’s high-energy Soho counter blending Japanese craft and European flavours into bold, playful tasting courses."
+      "summary": "Angelo Sato’s high-energy Soho counter blending Japanese craft and European flavours into bold, playful tasting courses.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 185,
+      "cheapest_wine_750ml_gbp": 68,
+      "pricing_notes": "Dinner only — counter tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ikoyi",
@@ -785,7 +975,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/ikoyi",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ikoyi+180+Strand+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ikoyi+London",
-      "summary": "Jeremy Chan’s boundary-pushing kitchen marrying micro-seasonal British produce with sub-Saharan West African spices."
+      "summary": "Jeremy Chan’s boundary-pushing kitchen marrying micro-seasonal British produce with sub-Saharan West African spices.",
+      "avg_lunch_gbp": 165,
+      "avg_dinner_gbp": 300,
+      "cheapest_wine_750ml_gbp": 85,
+      "pricing_notes": "Shorter lunch tasting menu Wed–Fri; full dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "jamavar",
@@ -805,7 +1000,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Jamavar%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jamavar%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Jamavar%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 76,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "kerfield-arms",
@@ -825,7 +1025,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Kerfield%20Arms%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kerfield%20Arms%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Kerfield%20Arms%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "kitchen-table",
@@ -845,7 +1050,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/kitchen-table",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kitchen+Table+Charlotte+Street+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Kitchen+Table+London",
-      "summary": "James Knappett’s 20-seat chef’s counter hidden in Fitzrovia where every course is finished and narrated before you."
+      "summary": "James Knappett’s 20-seat chef’s counter hidden in Fitzrovia where every course is finished and narrated before you.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 200,
+      "cheapest_wine_750ml_gbp": 76,
+      "pricing_notes": "Dinner only — 20-seat chef’s counter tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "kitchen-w8",
@@ -865,7 +1075,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Kitchen%20W8%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kitchen%20W8%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Kitchen%20W8%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 54,
+      "avg_dinner_gbp": 88,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Set lunch menu; 3-course à la carte dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "kol",
@@ -885,7 +1100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=KOL%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KOL%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=KOL%20London",
-      "summary": "One-Michelin-starred latin american restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred latin american restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 96,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "la-trompette",
@@ -905,7 +1125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=La%20Trompette%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Trompette%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=La%20Trompette%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 62,
+      "avg_dinner_gbp": 92,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "3-course fixed-price menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "labombe",
@@ -925,7 +1150,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Labombe%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Labombe%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Labombe%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "legado-london",
@@ -945,7 +1175,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/legado",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Legado+Shoreditch+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Legado+Shoreditch+London",
-      "summary": "Nieves Barragán Mohacho’s soulful regional Spanish kitchen and taberna in Shoreditch, newly awarded One Star in 2026."
+      "summary": "Nieves Barragán Mohacho’s soulful regional Spanish kitchen and taberna in Shoreditch, newly awarded One Star in 2026.",
+      "avg_lunch_gbp": 62,
+      "avg_dinner_gbp": 92,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Regional Spanish sharing plates average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lita",
@@ -965,7 +1200,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Lita%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lita%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Lita%20London",
-      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "luca",
@@ -985,7 +1225,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Luca%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Luca%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Luca%20London",
-      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "mauro-colagreco",
@@ -1005,7 +1250,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Mauro%20Colagreco%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mauro%20Colagreco%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Mauro%20Colagreco%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "michael-caines-at-the-stafford",
@@ -1025,7 +1275,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Michael%20Caines%20at%20the%20Stafford%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Michael%20Caines%20at%20the%20Stafford%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Michael%20Caines%20at%20the%20Stafford%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 104,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "mountain",
@@ -1045,7 +1300,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Mountain%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mountain%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Mountain%20London",
-      "summary": "One-Michelin-starred spanish & grill restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred spanish & grill restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "murano",
@@ -1065,7 +1325,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Murano%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Murano%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Murano%20London",
-      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "muse",
@@ -1085,7 +1350,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Muse%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Muse%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Muse%20London",
-      "summary": "One-Michelin-starred creative restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred creative restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "oma-london",
@@ -1105,7 +1375,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/oma",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oma+Borough+Market+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Oma+Borough+Market+London",
-      "summary": "David Carter’s vibrant Greek-inspired open-fire restaurant and crudo bar above Borough Market—the UK’s first starred Greek venue."
+      "summary": "David Carter’s vibrant Greek-inspired open-fire restaurant and crudo bar above Borough Market—the UK’s first starred Greek venue.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ormer",
@@ -1125,7 +1400,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Ormer%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ormer%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ormer%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 96,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pavyllon",
@@ -1145,7 +1425,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pavyllon%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pavyllon%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pavyllon%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "petrus",
@@ -1165,7 +1450,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=P%C3%A9trus%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=P%C3%A9trus%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=P%C3%A9trus%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pied-a-terre",
@@ -1185,7 +1475,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pied%20%C3%A0%20Terre%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pied%20%C3%A0%20Terre%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pied%20%C3%A0%20Terre%20London",
-      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "plates-london",
@@ -1205,7 +1500,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/plates-london",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plates+320+Old+Street+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Plates+London",
-      "summary": "Kirk and Keeley Haworth’s pioneering Shoreditch dining room—the UK’s first fully plant-based restaurant to earn a Michelin star."
+      "summary": "Kirk and Keeley Haworth’s pioneering Shoreditch dining room—the UK’s first fully plant-based restaurant to earn a Michelin star.",
+      "avg_lunch_gbp": 75,
+      "avg_dinner_gbp": 98,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "7-course plant-based tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "portland",
@@ -1225,7 +1525,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Portland%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Portland%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Portland%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "quilon-restaurant",
@@ -1245,7 +1550,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Quilon%20Restaurant%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quilon%20Restaurant%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Quilon%20Restaurant%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-gordon-ramsay",
@@ -1265,7 +1575,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/restaurant-gordon-ramsay",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Gordon+Ramsay+Chelsea",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant+Gordon+Ramsay+London",
-      "summary": "London’s longest-running three-star institution in Chelsea, pairing classical French craft with polished hospitality."
+      "summary": "London’s longest-running three-star institution in Chelsea, pairing classical French craft with polished hospitality.",
+      "avg_lunch_gbp": 165,
+      "avg_dinner_gbp": 215,
+      "cheapest_wine_750ml_gbp": 98,
+      "pricing_notes": "Set lunch menu; Menu Prestige for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-gordon-ramsay-high",
@@ -1285,7 +1600,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/restaurant-gordon-ramsay-high",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Gordon+Ramsay+High+22+Bishopsgate",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant+Gordon+Ramsay+High+London",
-      "summary": "Intimate 12-seat chef’s table on the 60th floor of 22 Bishopsgate with sweeping City views; newly awarded One Star in 2026."
+      "summary": "Intimate 12-seat chef’s table on the 60th floor of 22 Bishopsgate with sweeping City views; newly awarded One Star in 2026.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 225,
+      "cheapest_wine_750ml_gbp": 95,
+      "pricing_notes": "Dinner only — 12-seat counter tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ritz-restaurant",
@@ -1305,7 +1625,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Ritz%20Restaurant%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ritz%20Restaurant%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ritz%20Restaurant%20London",
-      "summary": "Two-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 114,
+      "avg_dinner_gbp": 175,
+      "cheapest_wine_750ml_gbp": 64,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "river-cafe",
@@ -1325,7 +1650,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=River%20Caf%C3%A9%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=River%20Caf%C3%A9%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=River%20Caf%C3%A9%20London",
-      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred italian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 98,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 58,
+      "pricing_notes": "3-course Italian à la carte average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "row-on-5",
@@ -1345,7 +1675,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/row-on-5",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Row+on+5+Savile+Row+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Row+on+5+London",
-      "summary": "Jason Atherton and Spencer Metzger’s tailored Savile Row townhouse tasting menu, newly promoted to Two Michelin Stars in 2026."
+      "summary": "Jason Atherton and Spencer Metzger’s tailored Savile Row townhouse tasting menu, newly promoted to Two Michelin Stars in 2026.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 250,
+      "cheapest_wine_750ml_gbp": 95,
+      "pricing_notes": "Dinner tasting menu only (15-course progression)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sabor",
@@ -1365,7 +1700,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sabor%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sabor%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sabor%20London",
-      "summary": "One-Michelin-starred spanish & grill restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred spanish & grill restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sketch-the-lecture-room-and-library",
@@ -1385,7 +1725,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/sketch-the-lecture-room-and-library",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sketch+The+Lecture+Room+and+Library+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sketch+The+Lecture+Room+and+Library+London",
-      "summary": "Pierre Gagnaire’s opulent Mayfair dining room pairing playful, multi-plate French gastronomy with avant-garde design."
+      "summary": "Pierre Gagnaire’s opulent Mayfair dining room pairing playful, multi-plate French gastronomy with avant-garde design.",
+      "avg_lunch_gbp": 165,
+      "avg_dinner_gbp": 235,
+      "cheapest_wine_750ml_gbp": 105,
+      "pricing_notes": "Tasting menu service; lunch Thu–Sat",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sola",
@@ -1405,7 +1750,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sola%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sola%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sola%20London",
-      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sollip",
@@ -1425,7 +1775,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sollip%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sollip%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sollip%20London",
-      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "Dinner only — 9-course Korean-European tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "somssi",
@@ -1445,7 +1800,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Somssi%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Somssi%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Somssi%20London",
-      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred asian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "st-barts",
@@ -1465,7 +1825,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=St.%20Barts%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=St.%20Barts%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=St.%20Barts%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 85,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Shorter lunch tasting; 15-course dinner tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "st-john",
@@ -1485,7 +1850,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/st-john",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=St+JOHN+Smithfield+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=St+JOHN+Smithfield+London",
-      "summary": "Fergus Henderson’s whitewashed Smithfield icon of nose-to-tail British cooking, roast bone marrow, and warm madeleines."
+      "summary": "Fergus Henderson’s whitewashed Smithfield icon of nose-to-tail British cooking, roast bone marrow, and warm madeleines.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 78,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "3-course à la carte nose-to-tail average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "story",
@@ -1505,7 +1875,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Story%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Story%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Story%20London",
-      "summary": "Two-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 155,
+      "avg_dinner_gbp": 235,
+      "cheapest_wine_750ml_gbp": 75,
+      "pricing_notes": "Seasonal tasting menu; lunch Thu–Sat",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sushi-kanesaka",
@@ -1525,7 +1900,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sushi%20Kanesaka%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Kanesaka%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sushi%20Kanesaka%20London",
-      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 420,
+      "cheapest_wine_750ml_gbp": 140,
+      "pricing_notes": "Dinner only — omakase counter",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "taku",
@@ -1545,7 +1925,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Taku%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Taku%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Taku%20London",
-      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 180,
+      "avg_dinner_gbp": 260,
+      "cheapest_wine_750ml_gbp": 90,
+      "pricing_notes": "Omakase tasting menu (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-clove-club",
@@ -1565,7 +1950,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/the-clove-club",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Clove+Club+Shoreditch",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Clove+Club+London",
-      "summary": "Isaac McHale’s Shoreditch Town Hall flagship delivering ambitious, ingredient-obsessed British tasting menus."
+      "summary": "Isaac McHale’s Shoreditch Town Hall flagship delivering ambitious, ingredient-obsessed British tasting menus.",
+      "avg_lunch_gbp": 155,
+      "avg_dinner_gbp": 215,
+      "cheapest_wine_750ml_gbp": 68,
+      "pricing_notes": "Shorter lunch menu Thu–Sat; full dinner tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-harwood-arms",
@@ -1585,7 +1975,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Harwood%20Arms%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Harwood%20Arms%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Harwood%20Arms%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 78,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "3-course fixed-price gastropub menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-ledbury",
@@ -1605,7 +2000,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/the-ledbury",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Ledbury+London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Ledbury+London",
-      "summary": "Brett Graham’s celebrated Notting Hill dining room, renowned for wild British game, mushrooms, and precision."
+      "summary": "Brett Graham’s celebrated Notting Hill dining room, renowned for wild British game, mushrooms, and precision.",
+      "avg_lunch_gbp": 195,
+      "avg_dinner_gbp": 235,
+      "cheapest_wine_750ml_gbp": 88,
+      "pricing_notes": "Tasting menu for lunch (Fri–Sun) and dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-ninth",
@@ -1625,7 +2025,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Ninth%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Ninth%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Ninth%20London",
-      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred greek & mediterranean restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "tom-brown-at-the-capital",
@@ -1645,7 +2050,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Tom%20Brown%20at%20the%20Capital%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tom%20Brown%20at%20the%20Capital%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Tom%20Brown%20at%20the%20Capital%20London",
-      "summary": "One-Michelin-starred seafood restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred seafood restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 108,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "3-course à la carte average (lunch & dinner); wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "trinity",
@@ -1665,7 +2075,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Trinity%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Trinity%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Trinity%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 108,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "3-course seasonal menu; lunch Wed–Sun",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "trishna",
@@ -1685,7 +2100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Trishna%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Trishna%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Trishna%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 130,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "trivet",
@@ -1705,7 +2125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Trivet%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Trivet%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Trivet%20London",
-      "summary": "Two-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred contemporary restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 92,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "3-course à la carte average; wine list by chronology",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "umu",
@@ -1725,7 +2150,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Umu%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Umu%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Umu%20London",
-      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred japanese restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 82,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "veeraswamy",
@@ -1745,7 +2175,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Veeraswamy%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Veeraswamy%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Veeraswamy%20London",
-      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "wild-honey-st-james",
@@ -1765,7 +2200,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Wild%20Honey%20St%20James%20London",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wild%20Honey%20St%20James%20London",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Wild%20Honey%20St%20James%20London",
-      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in London featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 56,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "allium-at-askham-hall",
@@ -1785,7 +2225,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Allium%20at%20Askham%20Hall%20Askham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Allium%20at%20Askham%20Hall%20Askham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Allium%20at%20Askham%20Hall%20Askham",
-      "summary": "One-Michelin-starred modern british restaurant in Penrith, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Penrith, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 86,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "cedar-tree",
@@ -1805,7 +2250,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Cedar%20Tree%20Farlam",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cedar%20Tree%20Farlam",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Cedar%20Tree%20Farlam",
-      "summary": "One-Michelin-starred indian restaurant in Brampton, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred indian restaurant in Brampton, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 52,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 30,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "fifty-two-harrogate",
@@ -1825,7 +2275,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/north-yorkshire/harrogate/restaurant/fifty-two",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=FIFTY+TWO+Rudding+Park+Harrogate",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=FIFTY+TWO+Rudding+Park+Harrogate",
-      "summary": "Adam Degg’s immersive kitchen-garden chef’s table housed in converted shipping containers at Rudding Park; new One Star for 2026."
+      "summary": "Adam Degg’s immersive kitchen-garden chef’s table housed in converted shipping containers at Rudding Park; new One Star for 2026.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 140,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Dinner only — interactive chef’s table tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "forest-side",
@@ -1845,7 +2300,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Forest%20Side%20Grasmere",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Forest%20Side%20Grasmere",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Forest%20Side%20Grasmere",
-      "summary": "One-Michelin-starred modern british restaurant in Grasmere, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Grasmere, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 75,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "forge",
@@ -1865,7 +2325,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Forge%20Middleton%20Tyas",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Forge%20Middleton%20Tyas",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Forge%20Middleton%20Tyas",
-      "summary": "One-Michelin-starred contemporary restaurant in Middleton Tyas, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Middleton Tyas, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 32,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "heft",
@@ -1885,7 +2350,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Heft%20High%20Newton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Heft%20High%20Newton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Heft%20High%20Newton",
-      "summary": "One-Michelin-starred modern british restaurant in High Newton, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in High Newton, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 60,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "house-of-tides",
@@ -1905,7 +2375,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=House%20of%20Tides%20Newcastle",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=House%20of%20Tides%20Newcastle",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=House%20of%20Tides%20Newcastle",
-      "summary": "One-Michelin-starred contemporary restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 50,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 30,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "joro-oughtibridge",
@@ -1925,7 +2400,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/south-yorkshire/oughtibridge/restaurant/joro",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=JORO+Oughtibridge+Mill+Sheffield",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=JORO+Oughtibridge+Sheffield",
-      "summary": "Luke French’s riverside paper-mill dining room on the edge of the Peak District, winning its first Michelin star in 2026."
+      "summary": "Luke French’s riverside paper-mill dining room on the edge of the Peak District, winning its first Michelin star in 2026.",
+      "avg_lunch_gbp": 68,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "5-course lunch; 8-course tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lenclume",
@@ -1945,7 +2425,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/cumbria/cartmel/restaurant/l-enclume",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L+Enclume+Cartmel",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=L+Enclume+Cartmel",
-      "summary": "Simon Rogan’s Cumbrian pioneer housed in a 13th-century smithy, supplied daily by his nearby regenerative farm."
+      "summary": "Simon Rogan’s Cumbrian pioneer housed in a 13th-century smithy, supplied daily by his nearby regenerative farm.",
+      "avg_lunch_gbp": 250,
+      "avg_dinner_gbp": 250,
+      "cheapest_wine_750ml_gbp": 78,
+      "pricing_notes": "Full tasting menu for lunch and dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lake-road-kitchen",
@@ -1965,7 +2450,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Lake%20Road%20Kitchen%20Ambleside",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lake%20Road%20Kitchen%20Ambleside",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Lake%20Road%20Kitchen%20Ambleside",
-      "summary": "One-Michelin-starred contemporary restaurant in Ambleside, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Ambleside, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 54,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "mana",
@@ -1985,7 +2475,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Mana%20Manchester",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mana%20Manchester",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Mana%20Manchester",
-      "summary": "One-Michelin-starred modern british restaurant in Manchester, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Manchester, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "moor-hall",
@@ -2005,7 +2500,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/lancashire/aughton/restaurant/moor-hall",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moor+Hall+Aughton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Moor+Hall+Aughton",
-      "summary": "Mark Birchall’s Grade II*-listed Lancashire estate surrounded by five acres of kitchen gardens and lakeside tranquillity."
+      "summary": "Mark Birchall’s Grade II*-listed Lancashire estate surrounded by five acres of kitchen gardens and lakeside tranquillity.",
+      "avg_lunch_gbp": 125,
+      "avg_dinner_gbp": 245,
+      "cheapest_wine_750ml_gbp": 68,
+      "pricing_notes": "4-course lunch menu; 8-course dinner tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "northcote",
@@ -2025,7 +2525,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Northcote%20Langho",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Northcote%20Langho",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Northcote%20Langho",
-      "summary": "One-Michelin-starred modern british restaurant in Langho, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Langho, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "old-stamp-house",
@@ -2045,7 +2550,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Old%20Stamp%20House%20Ambleside",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Old%20Stamp%20House%20Ambleside",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Old%20Stamp%20House%20Ambleside",
-      "summary": "One-Michelin-starred contemporary restaurant in Ambleside, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Ambleside, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pentonbridge-inn",
@@ -2065,7 +2575,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pentonbridge%20Inn%20Penton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pentonbridge%20Inn%20Penton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pentonbridge%20Inn%20Penton",
-      "summary": "One-Michelin-starred modern british restaurant in Carlisle, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Carlisle, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pine",
@@ -2085,7 +2600,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pine%20Newcastle",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pine%20Newcastle",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pine%20Newcastle",
-      "summary": "One-Michelin-starred contemporary restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 165,
+      "cheapest_wine_750ml_gbp": 54,
+      "pricing_notes": "Dinner tasting menu (Fri–Sat lunch seasonally)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pipe-and-glass",
@@ -2105,7 +2625,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pipe%20and%20Glass%20South%20Dalton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pipe%20and%20Glass%20South%20Dalton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pipe%20and%20Glass%20South%20Dalton",
-      "summary": "One-Michelin-starred modern british restaurant in South Dalton, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in South Dalton, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 92,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-myse",
@@ -2125,7 +2650,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Restaurant%20M%C3%BDse%20Hovingham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20M%C3%BDse%20Hovingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant%20M%C3%BDse%20Hovingham",
-      "summary": "One-Michelin-starred contemporary restaurant in Hovingham, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Hovingham, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "rogan-co",
@@ -2145,7 +2675,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Rogan%20%26%20Co.%20Cartmel",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rogan%20%26%20Co.%20Cartmel",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Rogan%20%26%20Co.%20Cartmel",
-      "summary": "One-Michelin-starred modern british restaurant in Cartmel, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Cartmel, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 96,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "roots",
@@ -2165,7 +2700,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Roots%20York",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Roots%20York",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Roots%20York",
-      "summary": "One-Michelin-starred contemporary restaurant in York, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in York, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "shaun-rankin-at-grantley-hall",
@@ -2185,7 +2725,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Shaun%20Rankin%20at%20Grantley%20Hall%20Grantley",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shaun%20Rankin%20at%20Grantley%20Hall%20Grantley",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Shaun%20Rankin%20at%20Grantley%20Hall%20Grantley",
-      "summary": "One-Michelin-starred modern british restaurant in Ripon, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Ripon, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 32,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "skof-manchester",
@@ -2205,7 +2750,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/greater-manchester/manchester/restaurant/skof",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Skof+Federation+Street+Manchester",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Skof+Manchester",
-      "summary": "Tom Barnes’s unpretentious, precision-driven dining room inside an Edwardian textile warehouse in central Manchester."
+      "summary": "Tom Barnes’s unpretentious, precision-driven dining room inside an Edwardian textile warehouse in central Manchester.",
+      "avg_lunch_gbp": 52,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "4-course lunch menu; 12- or 15-course dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "so-lo",
@@ -2225,7 +2775,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=S%C5%8D%E2%80%93l%C5%8D%20Aughton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=S%C5%8D%E2%80%93l%C5%8D%20Aughton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=S%C5%8D%E2%80%93l%C5%8D%20Aughton",
-      "summary": "One-Michelin-starred modern british restaurant in Aughton, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Aughton, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 62,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "solstice-by-kenny-atkinson",
@@ -2245,7 +2800,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Solstice%20by%20Kenny%20Atkinson%20Newcastle",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Solstice%20by%20Kenny%20Atkinson%20Newcastle",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Solstice%20by%20Kenny%20Atkinson%20Newcastle",
-      "summary": "One-Michelin-starred modern british restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Newcastle upon Tyne, North East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "source",
@@ -2265,7 +2825,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Source%20Windermere",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Source%20Windermere",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Source%20Windermere",
-      "summary": "One-Michelin-starred contemporary restaurant in Windermere, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Windermere, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-angel",
@@ -2285,7 +2850,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Angel%20Hetton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Angel%20Hetton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Angel%20Hetton",
-      "summary": "One-Michelin-starred contemporary restaurant in Skipton, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Skipton, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 82,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-barn",
@@ -2305,7 +2875,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Barn%20Aughton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Barn%20Aughton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Barn%20Aughton",
-      "summary": "One-Michelin-starred modern british restaurant in Ormskirk, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Ormskirk, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 32,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-black-swan-at-oldstead",
@@ -2325,7 +2900,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/north-yorkshire/oldstead/restaurant/the-black-swan",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Black+Swan+at+Oldstead",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Black+Swan+at+Oldstead",
-      "summary": "Tommy Banks’s family-run North Yorkshire inn famous for preserving the harvest of its fields and walled garden."
+      "summary": "Tommy Banks’s family-run North Yorkshire inn famous for preserving the harvest of its fields and walled garden.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 175,
+      "cheapest_wine_750ml_gbp": 55,
+      "pricing_notes": "Dinner tasting menu (Sat lunch seasonally)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-cottage-in-the-wood",
@@ -2345,7 +2925,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Cottage%20in%20the%20Wood%20Braithwaite",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Cottage%20in%20the%20Wood%20Braithwaite",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Cottage%20in%20the%20Wood%20Braithwaite",
-      "summary": "One-Michelin-starred modern british restaurant in Braithwaite, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Braithwaite, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-dog-and-gun",
@@ -2365,7 +2950,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Dog%20and%20Gun%20Skelton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Dog%20and%20Gun%20Skelton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Dog%20and%20Gun%20Skelton",
-      "summary": "One-Michelin-starred modern british restaurant in Skelton, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Skelton, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-samling",
@@ -2385,7 +2975,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Samling%20Ambleside",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Samling%20Ambleside",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Samling%20Ambleside",
-      "summary": "One-Michelin-starred contemporary restaurant in Windermere, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Windermere, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-star-inn-at-harome",
@@ -2405,7 +3000,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Star%20Inn%20at%20Harome%20Harome",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Star%20Inn%20at%20Harome%20Harome",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Star%20Inn%20at%20Harome%20Harome",
-      "summary": "One-Michelin-starred modern british restaurant in Helmsley, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Helmsley, Yorkshire & Humber featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "white-swan",
@@ -2425,7 +3025,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=White%20Swan%20Fence",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=White%20Swan%20Fence",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=White%20Swan%20Fence",
-      "summary": "One-Michelin-starred modern british restaurant in Fence, North West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Fence, North West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 68,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "winteringham-fields",
@@ -2445,7 +3050,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Winteringham%20Fields%20Winteringham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Winteringham%20Fields%20Winteringham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Winteringham%20Fields%20Winteringham",
-      "summary": "One-Michelin-starred contemporary restaurant in Winteringham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Winteringham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "33-the-homend",
@@ -2465,7 +3075,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=33%20The%20Homend%20Ledbury",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=33%20The%20Homend%20Ledbury",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=33%20The%20Homend%20Ledbury",
-      "summary": "One-Michelin-starred modern british restaurant in Ledbury, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Ledbury, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 88,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "acleaf",
@@ -2485,7 +3100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=%C3%80cl%C3%A8af%20Plymouth",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%80cl%C3%A8af%20Plymouth",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=%C3%80cl%C3%A8af%20Plymouth",
-      "summary": "One-Michelin-starred contemporary restaurant in Plymouth, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Plymouth, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "artichoke",
@@ -2505,7 +3125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Artichoke%20Amersham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Artichoke%20Amersham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Artichoke%20Amersham",
-      "summary": "One-Michelin-starred modern british restaurant in Amersham, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Amersham, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ben-wilkinson-at-the-pass",
@@ -2525,7 +3150,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Ben%20Wilkinson%20at%20The%20Pass%20South%20Lodge",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ben%20Wilkinson%20at%20The%20Pass%20South%20Lodge",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ben%20Wilkinson%20at%20The%20Pass%20South%20Lodge",
-      "summary": "One-Michelin-starred modern british restaurant in Horsham, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Horsham, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat); wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "bulrush-bristol",
@@ -2545,7 +3175,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/bristol/bristol/restaurant/bulrush",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bulrush+Restaurant+Bristol",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Bulrush+Bristol",
-      "summary": "George Livesey’s cosy neighbourhood dining room in Kingsdown, marrying classical Anglo-French technique with Japanese and foraged accents."
+      "summary": "George Livesey’s cosy neighbourhood dining room in Kingsdown, marrying classical Anglo-French technique with Japanese and foraged accents.",
+      "avg_lunch_gbp": 55,
+      "avg_dinner_gbp": 98,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Set lunch Fri–Sat; tasting menu at dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "gidleigh-park",
@@ -2565,7 +3200,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Gidleigh%20Park%20Gidleigh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gidleigh%20Park%20Gidleigh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Gidleigh%20Park%20Gidleigh",
-      "summary": "One-Michelin-starred contemporary restaurant in Chagford, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Chagford, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "gravetye-manor",
@@ -2585,7 +3225,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Gravetye%20Manor%20West%20Hoathly",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gravetye%20Manor%20West%20Hoathly",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Gravetye%20Manor%20West%20Hoathly",
-      "summary": "One-Michelin-starred modern british restaurant in West Hoathly, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in West Hoathly, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "hide-and-fox",
@@ -2605,7 +3250,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Hide%20and%20Fox%20Hythe",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hide%20and%20Fox%20Hythe",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Hide%20and%20Fox%20Hythe",
-      "summary": "Two-Michelin-starred modern british restaurant in Hythe, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "Two-Michelin-starred modern british restaurant in Hythe, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 85,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch Fri–Sat; 8-course dinner tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "interlude",
@@ -2625,7 +3275,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Interlude%20Lower%20Beeding",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Interlude%20Lower%20Beeding",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Interlude%20Lower%20Beeding",
-      "summary": "One-Michelin-starred contemporary restaurant in Horsham, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Horsham, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 32,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "le-champignon-sauvage",
@@ -2645,7 +3300,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Le%20Champignon%20Sauvage%20Cheltenham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Champignon%20Sauvage%20Cheltenham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Le%20Champignon%20Sauvage%20Cheltenham",
-      "summary": "One-Michelin-starred french restaurant in Cheltenham, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in Cheltenham, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 56,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lumiere",
@@ -2665,7 +3325,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Lumi%C3%A8re%20Cheltenham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lumi%C3%A8re%20Cheltenham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Lumi%C3%A8re%20Cheltenham",
-      "summary": "One-Michelin-starred french restaurant in Cheltenham, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in Cheltenham, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 60,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lympstone-manor",
@@ -2685,7 +3350,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Lympstone%20Manor%20Lympstone",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lympstone%20Manor%20Lympstone",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Lympstone%20Manor%20Lympstone",
-      "summary": "One-Michelin-starred contemporary restaurant in Lympstone, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Lympstone, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "mare-by-rafael-cagali",
@@ -2705,7 +3375,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/east-sussex/hove/restaurant/mare-by-rafael-cagali",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mare+by+Rafael+Cagali+Hove",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Mare+by+Rafael+Cagali+Hove",
-      "summary": "Rafael Cagali’s coastal sister to Da Terra, bringing Brighton & Hove its first Michelin star in nearly 50 years in 2026."
+      "summary": "Rafael Cagali’s coastal sister to Da Terra, bringing Brighton & Hove its first Michelin star in nearly 50 years in 2026.",
+      "avg_lunch_gbp": 65,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "mark-poynton-at-caistor-hall",
@@ -2725,7 +3400,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Mark%20Poynton%20at%20Caistor%20Hall%20Caistor%20St%20Edmund",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mark%20Poynton%20at%20Caistor%20Hall%20Caistor%20St%20Edmund",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Mark%20Poynton%20at%20Caistor%20Hall%20Caistor%20St%20Edmund",
-      "summary": "One-Michelin-starred modern british restaurant in Norwich, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Norwich, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "meadowsweet",
@@ -2745,7 +3425,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Meadowsweet%20Holt",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Meadowsweet%20Holt",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Meadowsweet%20Holt",
-      "summary": "One-Michelin-starred modern british restaurant in Holt, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Holt, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "midsummer-house",
@@ -2765,7 +3450,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/cambridgeshire/cambridge/restaurant/midsummer-house",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Midsummer+House+Cambridge",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Midsummer+House+Cambridge",
-      "summary": "Daniel Clifford’s Victorian riverside villa on the Cam, serving deeply flavoured, technically accomplished tasting menus."
+      "summary": "Daniel Clifford’s Victorian riverside villa on the Cam, serving deeply flavoured, technically accomplished tasting menus.",
+      "avg_lunch_gbp": 145,
+      "avg_dinner_gbp": 245,
+      "cheapest_wine_750ml_gbp": 68,
+      "pricing_notes": "5-course lunch menu; 10-course dinner tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "morston-hall",
@@ -2785,7 +3475,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Morston%20Hall%20Morston",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Morston%20Hall%20Morston",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Morston%20Hall%20Morston",
-      "summary": "One-Michelin-starred modern british restaurant in Morston, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Morston, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 80,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "nut-tree-inn",
@@ -2805,7 +3500,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Nut%20Tree%20Inn%20Murcott",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nut%20Tree%20Inn%20Murcott",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Nut%20Tree%20Inn%20Murcott",
-      "summary": "One-Michelin-starred modern british restaurant in Murcott, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Murcott, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "olive-tree",
@@ -2825,7 +3525,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Olive%20Tree%20Bath",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Olive%20Tree%20Bath",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Olive%20Tree%20Bath",
-      "summary": "One-Michelin-starred contemporary restaurant in Bath, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Bath, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "osip",
@@ -2845,7 +3550,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/somerset/bruton/restaurant/osip",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Osip+Bruton+Somerset",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Osip+Bruton",
-      "summary": "Merlin Labron-Johnson’s deeply seasonal Somerset country inn where menus evolve daily from its own smallholdings."
+      "summary": "Merlin Labron-Johnson’s deeply seasonal Somerset country inn where menus evolve daily from its own smallholdings.",
+      "avg_lunch_gbp": 85,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Farm-to-table tasting menu (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "outlaw-s-fish-kitchen",
@@ -2865,7 +3575,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Outlaw's%20Fish%20Kitchen%20Port%20Isaac",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Outlaw's%20Fish%20Kitchen%20Port%20Isaac",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Outlaw's%20Fish%20Kitchen%20Port%20Isaac",
-      "summary": "One-Michelin-starred seafood restaurant in Port Isaac, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred seafood restaurant in Port Isaac, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "outlaws-new-road",
@@ -2885,7 +3600,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/cornwall/port-isaac/restaurant/outlaw-s-new-road",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Outlaws+New+Road+Port+Isaac",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Outlaws+New+Road+Port+Isaac",
-      "summary": "Nathan Outlaw’s relaxed Cornish seafood showcase overlooking Port Isaac, celebrating day-boat landings."
+      "summary": "Nathan Outlaw’s relaxed Cornish seafood showcase overlooking Port Isaac, celebrating day-boat landings.",
+      "avg_lunch_gbp": 95,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Set seafood menu (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "paul-ainsworth-at-no-6",
@@ -2905,7 +3625,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Paul%20Ainsworth%20at%20No.6%20Padstow",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paul%20Ainsworth%20at%20No.6%20Padstow",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Paul%20Ainsworth%20at%20No.6%20Padstow",
-      "summary": "One-Michelin-starred contemporary restaurant in Padstow, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Padstow, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 56,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "pea-porridge",
@@ -2925,7 +3650,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Pea%20Porridge%20Bury%20St%20Edmunds",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pea%20Porridge%20Bury%20St%20Edmunds",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Pea%20Porridge%20Bury%20St%20Edmunds",
-      "summary": "One-Michelin-starred greek & mediterranean restaurant in Bury St Edmunds, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred greek & mediterranean restaurant in Bury St Edmunds, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 64,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-hywel-jones-small-by-lucknam-park-small",
@@ -2945,7 +3675,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Restaurant%20Hywel%20Jones%20%3Csmall%3Eby%20Lucknam%20Park%3C%2Fsmall%3E%20Colerne",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Hywel%20Jones%20%3Csmall%3Eby%20Lucknam%20Park%3C%2Fsmall%3E%20Colerne",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant%20Hywel%20Jones%20%3Csmall%3Eby%20Lucknam%20Park%3C%2Fsmall%3E%20Colerne",
-      "summary": "One-Michelin-starred modern british restaurant in Colerne, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Colerne, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 46,
+      "avg_dinner_gbp": 80,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-twenty-two",
@@ -2965,7 +3700,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Restaurant%20Twenty-Two%20Cambridge",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Twenty-Two%20Cambridge",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant%20Twenty-Two%20Cambridge",
-      "summary": "One-Michelin-starred contemporary restaurant in Cambridge, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Cambridge, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sorrel",
@@ -2985,7 +3725,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sorrel%20Dorking",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sorrel%20Dorking",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sorrel%20Dorking",
-      "summary": "One-Michelin-starred modern british restaurant in Dorking, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Dorking, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sportsman",
@@ -3005,7 +3750,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Sportsman%20Whitstable",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sportsman%20Whitstable",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sportsman%20Whitstable",
-      "summary": "One-Michelin-starred modern british restaurant in Whitstable, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Whitstable, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 95,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "5-course tasting menu (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "stark",
@@ -3025,7 +3775,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Stark%20East%20Mersea",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Stark%20East%20Mersea",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Stark%20East%20Mersea",
-      "summary": "One-Michelin-starred modern british restaurant in East Mersea, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in East Mersea, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 72,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "starling",
@@ -3045,7 +3800,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Starling%20Esher",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Starling%20Esher",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Starling%20Esher",
-      "summary": "One-Michelin-starred modern british restaurant in Esher, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Esher, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-bybrook",
@@ -3065,7 +3825,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Bybrook%20Castle%20Combe",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Bybrook%20Castle%20Combe",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Bybrook%20Castle%20Combe",
-      "summary": "One-Michelin-starred modern british restaurant in Castle Combe, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Castle Combe, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 80,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-coach",
@@ -3085,7 +3850,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Coach%20Marlow",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Coach%20Marlow",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Coach%20Marlow",
-      "summary": "One-Michelin-starred modern british restaurant in Marlow, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Marlow, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 60,
+      "avg_dinner_gbp": 80,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-dining-room",
@@ -3105,7 +3875,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Dining%20Room%20Malmesbury",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Dining%20Room%20Malmesbury",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Dining%20Room%20Malmesbury",
-      "summary": "One-Michelin-starred contemporary restaurant in Malmesbury, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Malmesbury, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-fordwich-arms",
@@ -3125,7 +3900,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Fordwich%20Arms%20Fordwich",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Fordwich%20Arms%20Fordwich",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Fordwich%20Arms%20Fordwich",
-      "summary": "One-Michelin-starred contemporary restaurant in Fordwich, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Fordwich, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 68,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-elephant",
@@ -3145,7 +3925,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Elephant%20Torquay",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Elephant%20Torquay",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Elephant%20Torquay",
-      "summary": "One-Michelin-starred modern british restaurant in Torquay, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Torquay, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 88,
+      "avg_dinner_gbp": 120,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "3-course à la carte average (lunch & dinner); wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-fat-duck",
@@ -3165,7 +3950,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/berkshire/bray/restaurant/the-fat-duck",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Fat+Duck+Bray",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Fat+Duck+Bray",
-      "summary": "Heston Blumenthal’s multi-sensory culinary theatre in Berkshire, blending nostalgia, flavour science, and storytelling."
+      "summary": "Heston Blumenthal’s multi-sensory culinary theatre in Berkshire, blending nostalgia, flavour science, and storytelling.",
+      "avg_lunch_gbp": 325,
+      "avg_dinner_gbp": 325,
+      "cheapest_wine_750ml_gbp": 115,
+      "pricing_notes": "Fixed Anthology tasting menu (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-hand-and-flowers",
@@ -3185,7 +3975,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/buckinghamshire/marlow/restaurant/the-hand-and-flowers",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Hand+and+Flowers+Marlow",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Hand+and+Flowers+Marlow",
-      "summary": "Tom Kerridge’s celebrated Buckinghamshire gastropub—the first pub in the UK to hold Two Michelin Stars."
+      "summary": "Tom Kerridge’s celebrated Buckinghamshire gastropub—the first pub in the UK to hold Two Michelin Stars.",
+      "avg_lunch_gbp": 95,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "3-course à la carte average; set lunch Wed–Fri",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-hind-s-head",
@@ -3205,7 +4000,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Hind's%20Head%20Bray",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Hind's%20Head%20Bray",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Hind's%20Head%20Bray",
-      "summary": "One-Michelin-starred modern british restaurant in Bray, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Bray, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 54,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-latymer",
@@ -3225,7 +4025,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Latymer%20Bagshot",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Latymer%20Bagshot",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Latymer%20Bagshot",
-      "summary": "One-Michelin-starred contemporary restaurant in Bagshot, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Bagshot, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 56,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-masons-arms",
@@ -3245,7 +4050,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Masons%20Arms%20Knowstone",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Masons%20Arms%20Knowstone",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Masons%20Arms%20Knowstone",
-      "summary": "One-Michelin-starred french restaurant in South Molton, South West featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred french restaurant in South Molton, South West featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 32,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-neptune",
@@ -3265,7 +4075,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Neptune%20Hunstanton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Neptune%20Hunstanton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Neptune%20Hunstanton",
-      "summary": "One-Michelin-starred contemporary restaurant in Old Hunstanton, East of England featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Old Hunstanton, East of England featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 108,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Dinner only — 6-course coastal tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-tudor-pass",
@@ -3285,7 +4100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Tudor%20Pass%20Egham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Tudor%20Pass%20Egham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Tudor%20Pass%20Egham",
-      "summary": "One-Michelin-starred contemporary restaurant in Egham, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Egham, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-waterside-inn",
@@ -3305,7 +4125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/berkshire/bray/restaurant/waterside-inn",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Waterside+Inn+Bray",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Waterside+Inn+Bray",
-      "summary": "The Roux family’s timeless riverside sanctuary in Bray, holding three Michelin stars for over four decades."
+      "summary": "The Roux family’s timeless riverside sanctuary in Bray, holding three Michelin stars for over four decades.",
+      "avg_lunch_gbp": 195,
+      "avg_dinner_gbp": 225,
+      "cheapest_wine_750ml_gbp": 85,
+      "pricing_notes": "3-course à la carte or Menu Exceptionnel",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ugly-butterfly-by-adam-handling",
@@ -3325,7 +4150,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/cornwall/newquay/restaurant/ugly-butterfly",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ugly+Butterfly+by+Adam+Handling+Newquay",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ugly+Butterfly+Newquay",
-      "summary": "Adam Handling’s zero-waste Cornish showcase overlooking Fistral Beach, newly awarded One Michelin Star in 2026."
+      "summary": "Adam Handling’s zero-waste Cornish showcase overlooking Fistral Beach, newly awarded One Michelin Star in 2026.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 118,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "4-course coastal menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "wilsons-bristol",
@@ -3345,7 +4175,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/bristol/bristol/restaurant/wilsons",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wilsons+Chandos+Road+Bristol",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Wilsons+Bristol",
-      "summary": "Jan Ostle and Mary Wilson’s intimate Redland bistro supplied by their own two-acre market garden; awarded One Star alongside its Green Star."
+      "summary": "Jan Ostle and Mary Wilson’s intimate Redland bistro supplied by their own two-acre market garden; awarded One Star alongside its Green Star.",
+      "avg_lunch_gbp": 42,
+      "avg_dinner_gbp": 75,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Set lunch Wed–Sat; 6-course dinner tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "woven-by-adam-smith",
@@ -3365,7 +4200,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Woven%20by%20Adam%20Smith%20Ascot",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Woven%20by%20Adam%20Smith%20Ascot",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Woven%20by%20Adam%20Smith%20Ascot",
-      "summary": "One-Michelin-starred contemporary restaurant in Ascot, South East featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Ascot, South East featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 100,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "adam-s",
@@ -3385,7 +4225,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Adam's%20Birmingham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Adam's%20Birmingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Adam's%20Birmingham",
-      "summary": "One-Michelin-starred contemporary restaurant in Birmingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Birmingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 74,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "alchemilla",
@@ -3405,7 +4250,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Alchemilla%20Nottingham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alchemilla%20Nottingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Alchemilla%20Nottingham",
-      "summary": "One-Michelin-starred modern british restaurant in Nottingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Nottingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "grace-savour",
@@ -3425,7 +4275,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Grace%20%26%20Savour%20Hampton%20in%20Arden",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grace%20%26%20Savour%20Hampton%20in%20Arden",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Grace%20%26%20Savour%20Hampton%20in%20Arden",
-      "summary": "One-Michelin-starred contemporary restaurant in Hampton in Arden, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Hampton in Arden, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Dinner service only — tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "hambleton-hall",
@@ -3445,7 +4300,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Hambleton%20Hall%20Hambleton",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hambleton%20Hall%20Hambleton",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Hambleton%20Hall%20Hambleton",
-      "summary": "One-Michelin-starred modern british restaurant in Oakham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Oakham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "john-s-house",
@@ -3465,7 +4325,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=John's%20House%20Mountsorrel",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=John's%20House%20Mountsorrel",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=John's%20House%20Mountsorrel",
-      "summary": "One-Michelin-starred contemporary restaurant in Mountsorrel, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Mountsorrel, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Evening tasting menu only (Wed–Sat)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "opheem",
@@ -3485,7 +4350,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/west-midlands/birmingham/restaurant/opheem",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Opheem+Birmingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Opheem+Birmingham",
-      "summary": "Aktar Islam’s progressive Indian dining room in central Birmingham, reimagining subcontinental regional dishes with finesse."
+      "summary": "Aktar Islam’s progressive Indian dining room in central Birmingham, reimagining subcontinental regional dishes with finesse.",
+      "avg_lunch_gbp": 78,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": 55,
+      "pricing_notes": "5-course lunch menu; 10-course dinner tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-sat-bains",
@@ -3505,7 +4375,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/nottinghamshire/nottingham/restaurant/sat-bains",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Sat+Bains+Nottingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant+Sat+Bains+Nottingham",
-      "summary": "An unapologetically inventive Midlands destination tucked beside a Nottingham flyover, driven by fermentation and flavour."
+      "summary": "An unapologetically inventive Midlands destination tucked beside a Nottingham flyover, driven by fermentation and flavour.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 195,
+      "cheapest_wine_750ml_gbp": 62,
+      "pricing_notes": "Dinner only — 7- or 10-course tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "simpsons",
@@ -3525,7 +4400,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Simpsons%20Birmingham",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Simpsons%20Birmingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Simpsons%20Birmingham",
-      "summary": "One-Michelin-starred contemporary restaurant in Birmingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Birmingham, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 82,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-boat-lichfield",
@@ -3545,7 +4425,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/staffordshire/lichfield/restaurant/the-boat",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Boat+Restaurant+Lichfield",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Boat+Lichfield",
-      "summary": "Liam Dillon’s polished Staffordshire dining room backed by its own smallholding and kitchen garden; newly awarded One Star in 2026."
+      "summary": "Liam Dillon’s polished Staffordshire dining room backed by its own smallholding and kitchen garden; newly awarded One Star in 2026.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 105,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Set lunch Fri–Sat; tasting menu at dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-cross",
@@ -3565,7 +4450,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Cross%20Kenilworth",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Cross%20Kenilworth",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Cross%20Kenilworth",
-      "summary": "One-Michelin-starred modern british restaurant in Kenilworth, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Kenilworth, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-royal-oak",
@@ -3585,7 +4475,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Royal%20Oak%20Whatcote",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Royal%20Oak%20Whatcote",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Royal%20Oak%20Whatcote",
-      "summary": "One-Michelin-starred modern british restaurant in Whatcote, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Whatcote, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 84,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-wilderness-birmingham",
@@ -3605,7 +4500,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/west-midlands/birmingham/restaurant/the-wilderness",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Wilderness+Jewellery+Quarter+Birmingham",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Wilderness+Birmingham",
-      "summary": "Alex Claridge’s rock-and-roll Jewellery Quarter tasting menu room, newly awarded One Michelin Star in the 2026 guide."
+      "summary": "Alex Claridge’s rock-and-roll Jewellery Quarter tasting menu room, newly awarded One Michelin Star in the 2026 guide.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 46,
+      "pricing_notes": "Dinner only — 8-course tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "upstairs-by-tom-shepherd",
@@ -3625,7 +4525,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Upstairs%20by%20Tom%20Shepherd%20Lichfield",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Upstairs%20by%20Tom%20Shepherd%20Lichfield",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Upstairs%20by%20Tom%20Shepherd%20Lichfield",
-      "summary": "One-Michelin-starred contemporary restaurant in Lichfield, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Lichfield, Midlands featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Dinner service only — tasting menu; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "1887-torridon",
@@ -3645,7 +4550,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/highland/torridon/restaurant/1887",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=1887+Restaurant+The+Torridon+Scotland",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=1887+The+Torridon",
-      "summary": "Highland estate gastronomy on the shores of Upper Loch Torridon, earning both One Star and a Green Star in 2026."
+      "summary": "Highland estate gastronomy on the shores of Upper Loch Torridon, earning both One Star and a Green Star in 2026.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Dinner only — Highland tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "avery",
@@ -3665,7 +4575,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=AVERY%20Edinburgh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AVERY%20Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=AVERY%20Edinburgh",
-      "summary": "One-Michelin-starred creative restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred creative restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 66,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "cail-bruich",
@@ -3685,7 +4600,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/glasgow/glasgow/restaurant/cail-bruich",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cail+Bruich+Glasgow",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Cail+Bruich+Glasgow",
-      "summary": "Lorna McNee’s intimate West End Glasgow dining room uniting exemplary Scottish seafood and game with warm service."
+      "summary": "Lorna McNee’s intimate West End Glasgow dining room uniting exemplary Scottish seafood and game with warm service.",
+      "avg_lunch_gbp": 75,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "Set lunch Thu–Sat; tasting menu at dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "condita",
@@ -3705,7 +4625,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Condita%20Edinburgh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Condita%20Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Condita%20Edinburgh",
-      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 58,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "heron",
@@ -3725,7 +4650,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Heron%20Edinburgh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Heron%20Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Heron%20Edinburgh",
-      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 66,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "killiecrankie-house",
@@ -3745,7 +4675,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/perth-and-kinross/killiecrankie/restaurant/killiecrankie-house",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Killiecrankie+House+Perthshire",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Killiecrankie+House+Scotland",
-      "summary": "Tom and Matilda Tsappis’s playful Highland tasting room marrying Scottish produce with Japanese precision; new One Star for 2026."
+      "summary": "Tom and Matilda Tsappis’s playful Highland tasting room marrying Scottish produce with Japanese precision; new One Star for 2026.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 135,
+      "cheapest_wine_750ml_gbp": 52,
+      "pricing_notes": "Dinner only — Scottish-Japanese tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "loch-bay",
@@ -3765,7 +4700,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Loch%20Bay%20Isle%20of%20Skye",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Loch%20Bay%20Isle%20of%20Skye",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Loch%20Bay%20Isle%20of%20Skye",
-      "summary": "One-Michelin-starred contemporary restaurant in Stein, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Stein, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 56,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "lyla-edinburgh",
@@ -3785,7 +4725,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/city-of-edinburgh/edinburgh/restaurant/lyla",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lyla+Royal+Terrace+Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Lyla+Edinburgh",
-      "summary": "Stuart Ralston’s Georgian townhouse flagship on Royal Terrace celebrating line-caught Scottish shellfish and refined tasting plates."
+      "summary": "Stuart Ralston’s Georgian townhouse flagship on Royal Terrace celebrating line-caught Scottish shellfish and refined tasting plates.",
+      "avg_lunch_gbp": 95,
+      "avg_dinner_gbp": 165,
+      "cheapest_wine_750ml_gbp": 58,
+      "pricing_notes": "5-course lunch Fri–Sat; 10-course dinner tasting",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "martin-wishart",
@@ -3805,7 +4750,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Martin%20Wishart%20Edinburgh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Martin%20Wishart%20Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Martin%20Wishart%20Edinburgh",
-      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 82,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "restaurant-andrew-fairlie",
@@ -3825,7 +4775,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/perth-and-kinross/auchterarder/restaurant/andrew-fairlie-at-gleneagles",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant+Andrew+Fairlie+Gleneagles",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Restaurant+Andrew+Fairlie+Gleneagles",
-      "summary": "Scotland’s grande dame of French-Scottish fine dining at Gleneagles, famed for home-smoked Scottish lobster."
+      "summary": "Scotland’s grande dame of French-Scottish fine dining at Gleneagles, famed for home-smoked Scottish lobster.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 215,
+      "cheapest_wine_750ml_gbp": 74,
+      "pricing_notes": "Dinner only — à la carte or tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-glenturret-lalique",
@@ -3845,7 +4800,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/perth-and-kinross/crieff/restaurant/the-glenturret-lalique",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Glenturret+Lalique+Crieff",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Glenturret+Lalique+Crieff",
-      "summary": "Mark Donald’s crystal-lit gastronomic dining room set inside Scotland’s oldest working whisky distillery."
+      "summary": "Mark Donald’s crystal-lit gastronomic dining room set inside Scotland’s oldest working whisky distillery.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 210,
+      "cheapest_wine_750ml_gbp": 72,
+      "pricing_notes": "Dinner tasting menu only (Fri–Sat lunch seasonally)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-kitchin",
@@ -3865,7 +4825,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/city-of-edinburgh/edinburgh/restaurant/the-kitchin",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Kitchin+Leith+Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Kitchin+Edinburgh",
-      "summary": "Tom Kitchin’s Leith waterfront mainstay guided by a ‘From Nature to Plate’ philosophy rooted in Scottish larder."
+      "summary": "Tom Kitchin’s Leith waterfront mainstay guided by a ‘From Nature to Plate’ philosophy rooted in Scottish larder.",
+      "avg_lunch_gbp": 65,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": 48,
+      "pricing_notes": "Set lunch menu; à la carte & tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-peat-inn",
@@ -3885,7 +4850,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Peat%20Inn%20Peat%20Inn",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Peat%20Inn%20Peat%20Inn",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Peat%20Inn%20Peat%20Inn",
-      "summary": "One-Michelin-starred contemporary restaurant in Peat Inn, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Peat Inn, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 40,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "timberyard",
@@ -3905,7 +4875,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Timberyard%20Edinburgh",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Timberyard%20Edinburgh",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Timberyard%20Edinburgh",
-      "summary": "One-Michelin-starred modern british restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Edinburgh, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 42,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "unalome-small-by-graeme-cheevers-small",
@@ -3925,7 +4900,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Unalome%20%3Csmall%3Eby%20Graeme%20Cheevers%3C%2Fsmall%3E%20Glasgow",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Unalome%20%3Csmall%3Eby%20Graeme%20Cheevers%3C%2Fsmall%3E%20Glasgow",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Unalome%20%3Csmall%3Eby%20Graeme%20Cheevers%3C%2Fsmall%3E%20Glasgow",
-      "summary": "One-Michelin-starred modern british restaurant in Glasgow, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred modern british restaurant in Glasgow, Scotland featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 76,
+      "avg_dinner_gbp": 125,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "beach-house",
@@ -3945,7 +4925,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Beach%20House%20Swansea",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beach%20House%20Swansea",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Beach%20House%20Swansea",
-      "summary": "One-Michelin-starred contemporary restaurant in Oxwich, Wales featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Oxwich, Wales featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 70,
+      "avg_dinner_gbp": 110,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "gorse-cardiff",
@@ -3965,7 +4950,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/cardiff/cardiff/restaurant/gorse",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gorse+Restaurant+Pontcanna+Cardiff",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Gorse+Cardiff",
-      "summary": "Tom Waters’s Pontcanna landmark—the first restaurant in Cardiff ever awarded a Michelin star—celebrating hyper-local Welsh larder."
+      "summary": "Tom Waters’s Pontcanna landmark—the first restaurant in Cardiff ever awarded a Michelin star—celebrating hyper-local Welsh larder.",
+      "avg_lunch_gbp": 48,
+      "avg_dinner_gbp": 88,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "4-course lunch Fri–Sat; 7- or 10-course dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "home",
@@ -3985,7 +4975,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Home%20Vale%20of%20Glamorgan",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Home%20Vale%20of%20Glamorgan",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Home%20Vale%20of%20Glamorgan",
-      "summary": "One-Michelin-starred contemporary restaurant in Penarth, Wales featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Penarth, Wales featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 115,
+      "cheapest_wine_750ml_gbp": 44,
+      "pricing_notes": "Dinner only — surprise 8-course tasting menu",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "sosban-and-the-old-butchers",
@@ -4005,7 +5000,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/isle-of-anglesey/menai-bridge/restaurant/sosban-the-old-butchers",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sosban+and+The+Old+Butchers+Menai+Bridge",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Sosban+and+The+Old+Butchers+Menai+Bridge",
-      "summary": "Stephen Stevens’s cosy 16-cover former Anglesey butcher’s shop serving surprise tasting menus of coastal Welsh produce."
+      "summary": "Stephen Stevens’s cosy 16-cover former Anglesey butcher’s shop serving surprise tasting menus of coastal Welsh produce.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 145,
+      "cheapest_wine_750ml_gbp": null,
+      "pricing_notes": "Dinner only — surprise tasting menu; bespoke wine pairing",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-whitebrook",
@@ -4025,7 +5025,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=The%20Whitebrook%20Monmouthshire",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Whitebrook%20Monmouthshire",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The%20Whitebrook%20Monmouthshire",
-      "summary": "One-Michelin-starred contemporary restaurant in Whitebrook, Wales featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Whitebrook, Wales featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 54,
+      "avg_dinner_gbp": 90,
+      "cheapest_wine_750ml_gbp": 50,
+      "pricing_notes": "3-course à la carte average (lunch & dinner)",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "walnut-tree",
@@ -4045,7 +5050,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/restaurants?q=Walnut%20Tree%20Monmouthshire",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Walnut%20Tree%20Monmouthshire",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Walnut%20Tree%20Monmouthshire",
-      "summary": "One-Michelin-starred contemporary restaurant in Abergavenny, Wales featured in the 2026 Michelin Guide Great Britain & Ireland."
+      "summary": "One-Michelin-starred contemporary restaurant in Abergavenny, Wales featured in the 2026 Michelin Guide Great Britain & Ireland.",
+      "avg_lunch_gbp": 55,
+      "avg_dinner_gbp": 85,
+      "cheapest_wine_750ml_gbp": 34,
+      "pricing_notes": "3-course à la carte average",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ynyshir",
@@ -4065,7 +5075,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/ceredigion/eglwysfach/restaurant/ynyshir",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ynyshir+Restaurant+Wales",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=Ynyshir+Machynlleth",
-      "summary": "Gareth Ward’s high-octane, DJ-soundtracked 30-course feast in mid-Wales built on ageing, fire, fat, and Japanese seasonings."
+      "summary": "Gareth Ward’s high-octane, DJ-soundtracked 30-course feast in mid-Wales built on ageing, fire, fat, and Japanese seasonings.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 385,
+      "cheapest_wine_750ml_gbp": 95,
+      "pricing_notes": "Dinner-only 30-course tasting experience",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "ox-belfast",
@@ -4085,7 +5100,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/northern-ireland/belfast/restaurant/ox",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OX+Belfast",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=OX+Belfast",
-      "summary": "Stephen Toman and Alain Kerloc’h’s riverside Belfast trailblazer showcasing seasonal Ulster vegetables, seafood, and natural wines."
+      "summary": "Stephen Toman and Alain Kerloc’h’s riverside Belfast trailblazer showcasing seasonal Ulster vegetables, seafood, and natural wines.",
+      "avg_lunch_gbp": 48,
+      "avg_dinner_gbp": 95,
+      "cheapest_wine_750ml_gbp": 38,
+      "pricing_notes": "3-course set lunch; 6-course tasting dinner",
+      "pricing_last_updated": "21/12/2026"
     },
     {
       "id": "the-muddlers-club",
@@ -4105,7 +5125,12 @@
       "michelin_url": "https://guide.michelin.com/gb/en/northern-ireland/belfast/restaurant/the-muddlers-club",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Muddlers+Club+Belfast",
       "tripadvisor_url": "https://www.tripadvisor.co.uk/Search?q=The+Muddlers+Club+Belfast",
-      "summary": "Gareth McCaughey’s brick-walled Cathedral Quarter dining room pairing bold Northern Irish produce with an open kitchen buzz."
+      "summary": "Gareth McCaughey’s brick-walled Cathedral Quarter dining room pairing bold Northern Irish produce with an open kitchen buzz.",
+      "avg_lunch_gbp": null,
+      "avg_dinner_gbp": 88,
+      "cheapest_wine_750ml_gbp": 36,
+      "pricing_notes": "Dinner only — 7-course tasting menu",
+      "pricing_last_updated": "21/12/2026"
     }
   ],
   "review_stats": [

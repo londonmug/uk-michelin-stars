@@ -58,6 +58,26 @@ test('seed dataset covers all 205 UK 2026 Michelin venues across all four nation
   assert.equal(home.city, 'Penarth');
   assert.ok(home.lng > -3.25 && home.lng < -3.12, 'Home must be in Penarth, not Cowbridge');
 
+  // Verify pricing fields & realistic null handling for dinner-only and unpublished wine lists
+  let nullLunchCount = 0;
+  let nullWineCount = 0;
+  for (const r of data.restaurants) {
+    assert.ok('avg_lunch_gbp' in r && 'avg_dinner_gbp' in r && 'cheapest_wine_750ml_gbp' in r);
+    assert.ok(
+      typeof r.avg_dinner_gbp === 'number' && r.avg_dinner_gbp > 0,
+      `Invalid dinner price for ${r.name}`
+    );
+    assert.match(
+      r.pricing_last_updated,
+      /^\d{2}\/\d{2}\/\d{4}$/,
+      `Expected UK date for pricing_last_updated on ${r.name}`
+    );
+    if (r.avg_lunch_gbp === null) nullLunchCount++;
+    if (r.cheapest_wine_750ml_gbp === null) nullWineCount++;
+  }
+  assert.ok(nullLunchCount >= 10, `Expected dinner-only venues with null lunch, got ${nullLunchCount}`);
+  assert.ok(nullWineCount >= 3, `Expected venues with null unpublished wine price, got ${nullWineCount}`);
+
   const nations = new Set(data.restaurants.map((r) => r.nation));
   for (const expected of ['England', 'Scotland', 'Wales', 'Northern Ireland']) {
     assert.ok(nations.has(expected), `Missing UK nation: ${expected}`);

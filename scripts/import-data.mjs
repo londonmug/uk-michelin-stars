@@ -104,6 +104,21 @@ function toInt(val) {
   return Number.isFinite(n) && n >= 0 ? Math.round(n) : 0;
 }
 
+function toNullableGbp(val, fallback = null) {
+  if (val === undefined) return fallback;
+  if (val === null) return null;
+  const cleaned = String(val).replace(/£|,/g, '').trim();
+  if (!cleaned || /^(null|n\/a|na|-|—)$/i.test(cleaned)) return null;
+  const n = Number(cleaned);
+  return Number.isFinite(n) && n > 0 ? Number(n.toFixed(2)) : null;
+}
+
+function todayUkDate() {
+  const iso = new Date().toISOString().slice(0, 10);
+  const [y, m, d] = iso.split('-');
+  return `${d}/${m}/${y}`;
+}
+
 function buildReviewStat(restaurantId, platform, counts, lastUpdated) {
   const five = toInt(counts.five);
   const four = toInt(counts.four);
@@ -267,6 +282,13 @@ Options:
     const green = String(raw.green_star ?? 'false').toLowerCase();
     const encoded = encodeURIComponent(`${raw.name} ${raw.city || raw.region || ''}`);
 
+    const existing = restaurantMap.get(id);
+    const hasPricingInput =
+      'avg_lunch_gbp' in raw ||
+      'avg_dinner_gbp' in raw ||
+      'cheapest_wine_750ml_gbp' in raw ||
+      'pricing_notes' in raw;
+
     restaurantMap.set(id, {
       id,
       name: String(raw.name).trim(),
@@ -287,7 +309,23 @@ Options:
         raw.google_maps_url || `https://www.google.com/maps/search/?api=1&query=${encoded}`,
       tripadvisor_url:
         raw.tripadvisor_url || `https://www.tripadvisor.co.uk/Search?q=${encoded}`,
-      summary: String(raw.summary || '').trim(),
+      summary: String(raw.summary || existing?.summary || '').trim(),
+      avg_lunch_gbp: toNullableGbp(raw.avg_lunch_gbp, existing?.avg_lunch_gbp ?? null),
+      avg_dinner_gbp: toNullableGbp(raw.avg_dinner_gbp, existing?.avg_dinner_gbp ?? null),
+      cheapest_wine_750ml_gbp: toNullableGbp(
+        raw.cheapest_wine_750ml_gbp,
+        existing?.cheapest_wine_750ml_gbp ?? null
+      ),
+      pricing_notes:
+        raw.pricing_notes !== undefined
+          ? String(raw.pricing_notes).trim()
+          : existing?.pricing_notes || '',
+      pricing_last_updated:
+        raw.pricing_last_updated !== undefined && String(raw.pricing_last_updated).trim()
+          ? String(raw.pricing_last_updated).trim()
+          : hasPricingInput
+          ? todayUkDate()
+          : existing?.pricing_last_updated || '',
     });
     restaurantsAdded++;
   };

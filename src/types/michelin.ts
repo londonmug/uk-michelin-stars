@@ -40,6 +40,11 @@ export interface Restaurant {
   google_maps_url: string;
   tripadvisor_url: string;
   summary: string;
+  avg_lunch_gbp: number | null;
+  avg_dinner_gbp: number | null;
+  cheapest_wine_750ml_gbp: number | null;
+  pricing_notes: string;
+  pricing_last_updated: string; // UK format DD/MM/YYYY e.g. 21/12/2026
 }
 
 export interface ReviewStat {
@@ -120,6 +125,7 @@ export interface RankedRestaurant {
   histogram: StarHistogram;
   averageRating: number;
   bayesianScore: number;
+  valueIndex: number | null;
   lastUpdated: string;
   platformBreakdown: Partial<Record<ReviewPlatform, ReviewStat>>;
   trend: TrendSummary;
@@ -132,9 +138,29 @@ export type SortOption =
   | 'lowest_one_star_pct'
   | 'total_reviews'
   | 'biggest_risers'
-  | 'biggest_dippers';
+  | 'biggest_dippers'
+  | 'value_index'
+  | 'cheapest_lunch'
+  | 'cheapest_dinner'
+  | 'cheapest_wine';
 
-export type ViewMode = 'split' | 'map' | 'leaderboard';
+export type ViewMode = 'split' | 'map' | 'leaderboard' | 'pricing';
+
+export type PricingAxisMetric =
+  | 'avg_lunch_gbp'
+  | 'avg_dinner_gbp'
+  | 'cheapest_wine_750ml_gbp'
+  | 'dinner_two_plus_wine_gbp';
+
+export interface StarTierBenchmarks {
+  stars: MichelinStarLevel;
+  avgLunch: number;
+  avgDinner: number;
+  avgWine: number;
+  lunchCount: number;
+  dinnerCount: number;
+  wineCount: number;
+}
 
 export interface MapBoundsBox {
   north: number;
@@ -153,6 +179,9 @@ export interface FilterState {
   sortBy: SortOption;
   trendFilter: TrendFilter;
   trendWindow: TrendWindow;
+  maxLunchGbp: number | null;
+  maxDinnerGbp: number | null;
+  maxWineGbp: number | null;
   favouritesOnly: boolean;
   syncToMapBounds: boolean;
   bayesianPriorWeight: number;

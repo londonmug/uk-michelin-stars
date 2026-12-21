@@ -11,6 +11,7 @@ import type {
   StarHistogram,
 } from '../types/michelin';
 import { computeTrendSummary } from './history';
+import { computeValueIndex } from './pricing';
 
 export const PLATFORMS: ReviewPlatform[] = ['google', 'tripadvisor', 'opentable', 'yelp'];
 
@@ -165,6 +166,30 @@ export function sortRankedRestaurants(
         if (a.trend.momentumDelta !== b.trend.momentumDelta)
           return a.trend.momentumDelta - b.trend.momentumDelta;
         return b.trend.newReviews - a.trend.newReviews;
+      case 'value_index': {
+        const av = a.valueIndex ?? -Infinity;
+        const bv = b.valueIndex ?? -Infinity;
+        if (bv !== av) return bv - av;
+        return b.bayesianScore - a.bayesianScore;
+      }
+      case 'cheapest_lunch': {
+        const al = a.restaurant.avg_lunch_gbp ?? Infinity;
+        const bl = b.restaurant.avg_lunch_gbp ?? Infinity;
+        if (al !== bl) return al - bl;
+        return b.bayesianScore - a.bayesianScore;
+      }
+      case 'cheapest_dinner': {
+        const ad = a.restaurant.avg_dinner_gbp ?? Infinity;
+        const bd = b.restaurant.avg_dinner_gbp ?? Infinity;
+        if (ad !== bd) return ad - bd;
+        return b.bayesianScore - a.bayesianScore;
+      }
+      case 'cheapest_wine': {
+        const aw = a.restaurant.cheapest_wine_750ml_gbp ?? Infinity;
+        const bw = b.restaurant.cheapest_wine_750ml_gbp ?? Infinity;
+        if (aw !== bw) return aw - bw;
+        return b.bayesianScore - a.bayesianScore;
+      }
       default:
         return b.bayesianScore - a.bayesianScore;
     }
@@ -213,6 +238,27 @@ export function buildRankedRestaurants(
     if (filters.cuisine !== 'all' && restaurant.cuisine !== filters.cuisine) continue;
     if (filters.favouritesOnly && !favourites.has(restaurant.id)) continue;
 
+    // Optional max-price caps (exclude null values when user explicitly caps that metric)
+    if (
+      filters.maxLunchGbp !== null &&
+      (restaurant.avg_lunch_gbp === null || restaurant.avg_lunch_gbp > filters.maxLunchGbp)
+    ) {
+      continue;
+    }
+    if (
+      filters.maxDinnerGbp !== null &&
+      (restaurant.avg_dinner_gbp === null || restaurant.avg_dinner_gbp > filters.maxDinnerGbp)
+    ) {
+      continue;
+    }
+    if (
+      filters.maxWineGbp !== null &&
+      (restaurant.cheapest_wine_750ml_gbp === null ||
+        restaurant.cheapest_wine_750ml_gbp > filters.maxWineGbp)
+    ) {
+      continue;
+    }
+
     if (query) {
       const haystack = [
         restaurant.name,
@@ -250,6 +296,7 @@ export function buildRankedRestaurants(
       globalMean,
       filters.bayesianPriorWeight
     );
+    const valueIndex = computeValueIndex(bayesianScore, restaurant);
     const trend = computeTrendSummary(
       history,
       restaurant.id,
@@ -265,6 +312,7 @@ export function buildRankedRestaurants(
       histogram,
       averageRating,
       bayesianScore,
+      valueIndex,
       lastUpdated: latestDate || '2026-12-19',
       platformBreakdown,
       trend,
