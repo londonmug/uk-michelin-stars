@@ -1130,6 +1130,33 @@ button {
   color: var(--michelin-2);
 }
 
+.menu-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 11px;
+}
+
+.btn-menu-secondary {
+  text-decoration: none;
+  font-weight: 600;
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+  padding: 7px 13px;
+}
+
+.btn-menu-secondary:hover {
+  border-color: var(--ink-primary);
+  background: var(--bg-hover);
+}
+
+.menu-unavailable-note {
+  font-size: 0.77rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
 /* Value & Pricing Scatter View */
 .pricing-view {
   height: 100%;

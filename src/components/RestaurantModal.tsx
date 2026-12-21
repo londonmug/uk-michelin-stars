@@ -6,6 +6,8 @@ import {
   Globe,
   Heart,
   MapPin,
+  UtensilsCrossed,
+  Wine,
   X,
 } from 'lucide-react';
 import type {
@@ -41,6 +43,10 @@ interface RestaurantModalProps {
   onClose: () => void;
 }
 
+function isValidHttpUrl(url: string | null | undefined): url is string {
+  return typeof url === 'string' && /^https?:\/\//i.test(url.trim());
+}
+
 export const RestaurantModal: React.FC<RestaurantModalProps> = ({
   item,
   history,
@@ -63,6 +69,12 @@ export const RestaurantModal: React.FC<RestaurantModalProps> = ({
   if (!item) return null;
 
   const { restaurant, platformBreakdown } = item;
+  const validSampleMenuUrl = isValidHttpUrl(restaurant.sample_menu_url)
+    ? restaurant.sample_menu_url.trim()
+    : null;
+  const validWineListUrl = isValidHttpUrl(restaurant.wine_list_url)
+    ? restaurant.wine_list_url.trim()
+    : null;
   const allStats = Object.values(platformBreakdown).filter(Boolean) as ReviewStat[];
   const combinedHistogram = computeHistogram(allStats);
   const combinedAvg = computeAverageFromHistogram(combinedHistogram);
@@ -340,7 +352,38 @@ export const RestaurantModal: React.FC<RestaurantModalProps> = ({
               </p>
             )}
 
-            <p style={{ margin: '6px 0 0', fontSize: '0.71rem', color: 'var(--ink-muted)' }}>
+            {/* Sample Menu & Wine List Action Row */}
+            <div className="menu-actions-row">
+              {validSampleMenuUrl ? (
+                <a
+                  href={validSampleMenuUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-menu-secondary"
+                >
+                  <UtensilsCrossed size={14} />
+                  <span>View Sample Menu</span>
+                  <ExternalLink size={12} />
+                </a>
+              ) : (
+                <span className="menu-unavailable-note">Menu not published online</span>
+              )}
+
+              {validWineListUrl && (
+                <a
+                  href={validWineListUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-menu-secondary"
+                >
+                  <Wine size={14} />
+                  <span>View Wine List</span>
+                  <ExternalLink size={12} />
+                </a>
+              )}
+            </div>
+
+            <p style={{ margin: '8px 0 0', fontSize: '0.71rem', color: 'var(--ink-muted)' }}>
               Indicative per-person menu prices excluding discretionary service charge unless
               stated. Wine reflects the cheapest full 750ml bottle (excluding half-bottles and
               carafes).

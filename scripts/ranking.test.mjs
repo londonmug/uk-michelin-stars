@@ -58,11 +58,14 @@ test('seed dataset covers all 205 UK 2026 Michelin venues across all four nation
   assert.equal(home.city, 'Penarth');
   assert.ok(home.lng > -3.25 && home.lng < -3.12, 'Home must be in Penarth, not Cowbridge');
 
-  // Verify pricing fields & realistic null handling for dinner-only and unpublished wine lists
+  // Verify pricing fields, menu/wine URLs & realistic null handling
   let nullLunchCount = 0;
   let nullWineCount = 0;
+  let populatedMenuUrlCount = 0;
+  let nullMenuUrlCount = 0;
   for (const r of data.restaurants) {
     assert.ok('avg_lunch_gbp' in r && 'avg_dinner_gbp' in r && 'cheapest_wine_750ml_gbp' in r);
+    assert.ok('sample_menu_url' in r && 'wine_list_url' in r);
     assert.ok(
       typeof r.avg_dinner_gbp === 'number' && r.avg_dinner_gbp > 0,
       `Invalid dinner price for ${r.name}`
@@ -74,9 +77,20 @@ test('seed dataset covers all 205 UK 2026 Michelin venues across all four nation
     );
     if (r.avg_lunch_gbp === null) nullLunchCount++;
     if (r.cheapest_wine_750ml_gbp === null) nullWineCount++;
+    if (r.sample_menu_url !== null) {
+      assert.match(r.sample_menu_url, /^https?:\/\//i, `Invalid sample_menu_url on ${r.name}`);
+      populatedMenuUrlCount++;
+    } else {
+      nullMenuUrlCount++;
+    }
+    if (r.wine_list_url !== null) {
+      assert.match(r.wine_list_url, /^https?:\/\//i, `Invalid wine_list_url on ${r.name}`);
+    }
   }
   assert.ok(nullLunchCount >= 10, `Expected dinner-only venues with null lunch, got ${nullLunchCount}`);
   assert.ok(nullWineCount >= 3, `Expected venues with null unpublished wine price, got ${nullWineCount}`);
+  assert.ok(populatedMenuUrlCount >= 50, `Expected >= 50 real sample_menu_url entries, got ${populatedMenuUrlCount}`);
+  assert.ok(nullMenuUrlCount >= 3, `Expected >= 3 null sample_menu_url entries for fallback testing, got ${nullMenuUrlCount}`);
 
   const nations = new Set(data.restaurants.map((r) => r.nation));
   for (const expected of ['England', 'Scotland', 'Wales', 'Northern Ireland']) {

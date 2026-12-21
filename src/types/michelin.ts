@@ -45,6 +45,8 @@ export interface Restaurant {
   cheapest_wine_750ml_gbp: number | null;
   pricing_notes: string;
   pricing_last_updated: string; // UK format DD/MM/YYYY e.g. 21/12/2026
+  sample_menu_url: string | null;
+  wine_list_url: string | null;
 }
 
 export interface ReviewStat {

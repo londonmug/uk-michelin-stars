@@ -15,7 +15,7 @@ An editorial web application mapping Michelin-starred restaurants across the Uni
   - Sort by **Weighted Score (Bayesian)**, **Best Value Index**, **Cheapest Lunch / Dinner / Wine (£)**, **Biggest Risers (Improving)**, **Biggest Dippers (Declining)**, **Most 5-Star Reviews**, **Highest % 5-Star**, **Lowest % 1-Star**, or **Total Review Volume**.
   - Filter by **Michelin Star Level**, **Green Star**, **UK Nation / Region**, **Cuisine**, **Review Platform** (*All Combined, Google, TripAdvisor, OpenTable, Yelp*), **Momentum Trend** (*Improving / Dipping / Steady* over `30d`, `90d`, or `6m`), **Max Price Caps** (Lunch, Dinner, Wine), **Favourites**, or **Visible Map Area**.
 - **Restaurant Detail Modal**
-  - **Pricing & Value Benchmarks:** Average Lunch, Average Dinner, Cheapest 750ml Wine, Dinner for Two + Wine, menu notes, and percentage benchmark vs. the UK average for the same Michelin star tier.
+  - **Pricing & Value Benchmarks:** Average Lunch, Average Dinner, Cheapest 750ml Wine, Dinner for Two + Wine, menu notes, percentage benchmark vs. the UK average for the same Michelin star tier, and direct **View Sample Menu** / **View Wine List** buttons (opening verified HTML menu landing pages, or noting *"Menu not published online"* when `null`).
   - **Historical Review Momentum Chart:** Interactive dual-line chart comparing monthly newly-added review ratings against the cumulative lifetime baseline across platforms (`30d` / `90d` / `6m`).
   - Full 5, 4, 3, 2, and 1-star breakdown per platform shown as a stacked horizontal bar chart and comparison table.
   - Direct links to the restaurant’s website, Michelin Guide listing, Google Maps, and TripAdvisor, with UK-formatted sync date stamps (e.g. `19/12/2026`).

@@ -24,7 +24,9 @@ CREATE TABLE IF NOT EXISTS restaurants (
   avg_dinner_gbp          NUMERIC(7, 2),
   cheapest_wine_750ml_gbp NUMERIC(7, 2),
   pricing_notes           TEXT DEFAULT '',
-  pricing_last_updated    TEXT DEFAULT ''
+  pricing_last_updated    TEXT DEFAULT '',
+  sample_menu_url         TEXT,
+  wine_list_url           TEXT
 );
 
 CREATE TABLE IF NOT EXISTS review_stats (

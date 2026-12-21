@@ -113,6 +113,14 @@ function toNullableGbp(val, fallback = null) {
   return Number.isFinite(n) && n > 0 ? Number(n.toFixed(2)) : null;
 }
 
+function toNullableHttpUrl(val, fallback = null) {
+  if (val === undefined) return fallback;
+  if (val === null) return null;
+  const cleaned = String(val).trim();
+  if (!cleaned || /^(null|n\/a|na|-|—)$/i.test(cleaned)) return null;
+  return /^https?:\/\//i.test(cleaned) ? cleaned : null;
+}
+
 function todayUkDate() {
   const iso = new Date().toISOString().slice(0, 10);
   const [y, m, d] = iso.split('-');
@@ -326,6 +334,8 @@ Options:
           : hasPricingInput
           ? todayUkDate()
           : existing?.pricing_last_updated || '',
+      sample_menu_url: toNullableHttpUrl(raw.sample_menu_url, existing?.sample_menu_url ?? null),
+      wine_list_url: toNullableHttpUrl(raw.wine_list_url, existing?.wine_list_url ?? null),
     });
     restaurantsAdded++;
   };

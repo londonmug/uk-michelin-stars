@@ -30,7 +30,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://64goodgestreet.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "1890-by-gordon-ramsay",
@@ -55,7 +57,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "a-wong",
@@ -80,7 +84,9 @@
       "avg_dinner_gbp": 210,
       "cheapest_wine_750ml_gbp": 68,
       "pricing_notes": "Dim sum lunch average; Collections of China dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.awong.co.uk/menu/",
+      "wine_list_url": null
     },
     {
       "id": "akoko",
@@ -105,7 +111,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "alain-ducasse-at-the-dorchester",
@@ -130,7 +138,9 @@
       "avg_dinner_gbp": 245,
       "cheapest_wine_750ml_gbp": 110,
       "pricing_notes": "3-course set lunch; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.alainducasse-dorchester.com/menus/",
+      "wine_list_url": null
     },
     {
       "id": "alex-dilling-at-hotel-cafe-royal",
@@ -155,7 +165,9 @@
       "avg_dinner_gbp": 195,
       "cheapest_wine_750ml_gbp": 88,
       "pricing_notes": "3-course set lunch; 6-course tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "amaya",
@@ -180,7 +192,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.amaya.biz/menu/",
+      "wine_list_url": "https://www.amaya.biz/drinks/"
     },
     {
       "id": "ambassadors-clubhouse",
@@ -205,7 +219,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://ambassadorsclubhouse.com/food-drink/"
     },
     {
       "id": "angler",
@@ -230,7 +246,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://southplacehotel.com/eat-and-drink/"
     },
     {
       "id": "anglothai",
@@ -255,7 +273,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://anglothai.co.uk/menus/",
+      "wine_list_url": "https://anglothai.co.uk/journal/wines-at-anglothai/"
     },
     {
       "id": "aulis",
@@ -280,7 +300,9 @@
       "avg_dinner_gbp": 185,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Dinner only — 12-seat chef’s table; pairing focus",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "behind",
@@ -305,7 +327,9 @@
       "avg_dinner_gbp": 128,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Dinner only — 18-seat seafood tasting counter",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.behindrestaurant.co.uk/tasting-menu",
+      "wine_list_url": null
     },
     {
       "id": "benares",
@@ -330,7 +354,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "bonheur-by-matt-abe",
@@ -355,7 +381,9 @@
       "avg_dinner_gbp": 225,
       "cheapest_wine_750ml_gbp": 92,
       "pricing_notes": "3-course set lunch; full tasting menu at dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.bonheurbymattabe.com/menu/",
+      "wine_list_url": null
     },
     {
       "id": "brat",
@@ -380,7 +408,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Sharing wood-fire plates average per person",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://bratrestaurant.co.uk/menu/",
+      "wine_list_url": null
     },
     {
       "id": "brooklands",
@@ -405,7 +435,9 @@
       "avg_dinner_gbp": 195,
       "cheapest_wine_750ml_gbp": 86,
       "pricing_notes": "Set lunch Wed–Sat; tasting menu at dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "caractere",
@@ -430,7 +462,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.caractererestaurant.com/menu-1",
+      "wine_list_url": null
     },
     {
       "id": "casa-fofo",
@@ -455,7 +489,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "chez-bruce",
@@ -480,7 +516,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "3-course fixed-price lunch & dinner menus",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.chezbruce.co.uk/food/recent-menu/",
+      "wine_list_url": "https://www.chezbruce.co.uk/wine/"
     },
     {
       "id": "chishuru",
@@ -505,7 +543,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.chishuru.com/food-and-drink"
     },
     {
       "id": "core-by-clare-smyth",
@@ -530,7 +570,9 @@
       "avg_dinner_gbp": 235,
       "cheapest_wine_750ml_gbp": 95,
       "pricing_notes": "3-course lunch Thu–Sun; 7-course tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://corebyclaresmyth.com/menus/",
+      "wine_list_url": "https://www.corebyclaresmyth.com/wine/"
     },
     {
       "id": "corenucopia-by-clare-smyth",
@@ -555,7 +597,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "3-course luxury bistro à la carte average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "cornus",
@@ -580,7 +624,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://cornusrestaurant.co.uk/menus/",
+      "wine_list_url": "https://cornusrestaurant.co.uk/wine/"
     },
     {
       "id": "cycene",
@@ -605,7 +651,9 @@
       "avg_dinner_gbp": 195,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Dinner only — 10-course tasting; curated list on request",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "da-terra",
@@ -630,7 +678,9 @@
       "avg_dinner_gbp": 215,
       "cheapest_wine_750ml_gbp": 72,
       "pricing_notes": "Dinner tasting menu only (Sat lunch occasionally)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "dining-room-at-the-goring",
@@ -655,7 +705,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.thegoring.com/food-drink/"
     },
     {
       "id": "dinner-by-heston-blumenthal",
@@ -680,7 +732,9 @@
       "avg_dinner_gbp": 155,
       "cheapest_wine_750ml_gbp": 75,
       "pricing_notes": "3-course à la carte average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.dinnerbyheston.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "dorian",
@@ -705,7 +759,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "dysart-petersham",
@@ -730,7 +786,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "elystan-street",
@@ -755,7 +813,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Set lunch Tue–Fri; 3-course dinner average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.elystanstreet.com/menus/",
+      "wine_list_url": "https://www.elystanstreet.com/wine/"
     },
     {
       "id": "endo-at-the-rotunda",
@@ -780,7 +840,9 @@
       "avg_dinner_gbp": 295,
       "cheapest_wine_750ml_gbp": 95,
       "pricing_notes": "Omakase sushi counter (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "evelyn-s-table",
@@ -805,7 +867,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 55,
       "pricing_notes": "Dinner only — 12-seat basement counter",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "frog-by-adam-handling",
@@ -830,7 +894,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "galvin-la-chapelle",
@@ -855,7 +921,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "gymkhana",
@@ -880,7 +948,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "3-course set lunch; à la carte dinner average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://gymkhanalondon.com/menus/",
+      "wine_list_url": null
     },
     {
       "id": "helene-darroze-at-the-connaught",
@@ -905,7 +975,9 @@
       "avg_dinner_gbp": 235,
       "cheapest_wine_750ml_gbp": 115,
       "pricing_notes": "5-course lunch; 7-course Taste of Hélène dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "hide",
@@ -930,7 +1002,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://hide.co.uk/our-menus",
+      "wine_list_url": "https://hide.co.uk/wine-list"
     },
     {
       "id": "humble-chicken",
@@ -955,7 +1029,9 @@
       "avg_dinner_gbp": 185,
       "cheapest_wine_750ml_gbp": 68,
       "pricing_notes": "Dinner only — counter tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "ikoyi",
@@ -980,7 +1056,9 @@
       "avg_dinner_gbp": 300,
       "cheapest_wine_750ml_gbp": 85,
       "pricing_notes": "Shorter lunch tasting menu Wed–Fri; full dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "jamavar",
@@ -1005,7 +1083,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "kerfield-arms",
@@ -1030,7 +1110,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "kitchen-table",
@@ -1055,7 +1137,9 @@
       "avg_dinner_gbp": 200,
       "cheapest_wine_750ml_gbp": 76,
       "pricing_notes": "Dinner only — 20-seat chef’s counter tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "kitchen-w8",
@@ -1080,7 +1164,9 @@
       "avg_dinner_gbp": 88,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Set lunch menu; 3-course à la carte dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.kitchenw8.com/menus/",
+      "wine_list_url": "https://www.kitchenw8.com/wine/"
     },
     {
       "id": "kol",
@@ -1105,7 +1191,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "la-trompette",
@@ -1130,7 +1218,9 @@
       "avg_dinner_gbp": 92,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "3-course fixed-price menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.latrompette.co.uk/menus/",
+      "wine_list_url": "https://www.latrompette.co.uk/wine/"
     },
     {
       "id": "labombe",
@@ -1155,7 +1245,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "legado-london",
@@ -1180,7 +1272,9 @@
       "avg_dinner_gbp": 92,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Regional Spanish sharing plates average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.legadorestaurants.com/our-menus/",
+      "wine_list_url": null
     },
     {
       "id": "lita",
@@ -1205,7 +1299,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://litamarylebone.com/menu",
+      "wine_list_url": null
     },
     {
       "id": "luca",
@@ -1230,7 +1326,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "mauro-colagreco",
@@ -1255,7 +1353,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "michael-caines-at-the-stafford",
@@ -1280,7 +1380,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thestaffordlondon.com/dining/",
+      "wine_list_url": null
     },
     {
       "id": "mountain",
@@ -1305,7 +1407,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "murano",
@@ -1330,7 +1434,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.muranolondon.com/menus/",
+      "wine_list_url": null
     },
     {
       "id": "muse",
@@ -1355,7 +1461,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://musebytomaikens.co.uk/menu/",
+      "wine_list_url": null
     },
     {
       "id": "oma-london",
@@ -1380,7 +1488,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.oma.london/menus",
+      "wine_list_url": "https://www.oma.london/sample-food-menu-1"
     },
     {
       "id": "ormer",
@@ -1405,7 +1515,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "pavyllon",
@@ -1430,7 +1542,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.pavyllonlondon.com/menu-pavyllon-london/",
+      "wine_list_url": null
     },
     {
       "id": "petrus",
@@ -1455,7 +1569,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.gordonramsayrestaurants.com/petrus/menus/",
+      "wine_list_url": "https://www.gordonramsayrestaurants.com/petrus/about/worlds-best-wine-lists-2024/"
     },
     {
       "id": "pied-a-terre",
@@ -1480,7 +1596,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.pied-a-terre.co.uk/our-wines"
     },
     {
       "id": "plates-london",
@@ -1505,7 +1623,9 @@
       "avg_dinner_gbp": 98,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "7-course plant-based tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://plates-london.com/tasting-menu",
+      "wine_list_url": null
     },
     {
       "id": "portland",
@@ -1530,7 +1650,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://portlandrestaurant.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "quilon-restaurant",
@@ -1555,7 +1677,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "restaurant-gordon-ramsay",
@@ -1580,7 +1704,9 @@
       "avg_dinner_gbp": 215,
       "cheapest_wine_750ml_gbp": 98,
       "pricing_notes": "Set lunch menu; Menu Prestige for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.gordonramsayrestaurants.com/restaurant-gordon-ramsay/menus/",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-gordon-ramsay-high",
@@ -1605,7 +1731,9 @@
       "avg_dinner_gbp": 225,
       "cheapest_wine_750ml_gbp": 95,
       "pricing_notes": "Dinner only — 12-seat counter tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "ritz-restaurant",
@@ -1630,7 +1758,9 @@
       "avg_dinner_gbp": 175,
       "cheapest_wine_750ml_gbp": 64,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.theritzlondon.com/restaurant-epicurean-menu",
+      "wine_list_url": null
     },
     {
       "id": "river-cafe",
@@ -1655,7 +1785,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 58,
       "pricing_notes": "3-course Italian à la carte average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "row-on-5",
@@ -1680,7 +1812,9 @@
       "avg_dinner_gbp": 250,
       "cheapest_wine_750ml_gbp": 95,
       "pricing_notes": "Dinner tasting menu only (15-course progression)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.rowon5london.com/menus",
+      "wine_list_url": null
     },
     {
       "id": "sabor",
@@ -1705,7 +1839,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "sketch-the-lecture-room-and-library",
@@ -1730,7 +1866,9 @@
       "avg_dinner_gbp": 235,
       "cheapest_wine_750ml_gbp": 105,
       "pricing_notes": "Tasting menu service; lunch Thu–Sat",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "sola",
@@ -1755,7 +1893,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "sollip",
@@ -1780,7 +1920,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "Dinner only — 9-course Korean-European tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.sollip.co.uk/menu-1",
+      "wine_list_url": "https://www.sollip.co.uk/wine"
     },
     {
       "id": "somssi",
@@ -1805,7 +1947,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "st-barts",
@@ -1830,7 +1974,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Shorter lunch tasting; 15-course dinner tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://restaurant-stbarts.co.uk/food-and-drink/"
     },
     {
       "id": "st-john",
@@ -1855,7 +2001,9 @@
       "avg_dinner_gbp": 78,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "3-course à la carte nose-to-tail average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://stjohnrestaurant.com/a/menus",
+      "wine_list_url": "https://stjohnrestaurant.com/st-john-wines/"
     },
     {
       "id": "story",
@@ -1880,7 +2028,9 @@
       "avg_dinner_gbp": 235,
       "cheapest_wine_750ml_gbp": 75,
       "pricing_notes": "Seasonal tasting menu; lunch Thu–Sat",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://restaurantstory.co.uk/menu/",
+      "wine_list_url": null
     },
     {
       "id": "sushi-kanesaka",
@@ -1905,7 +2055,9 @@
       "avg_dinner_gbp": 420,
       "cheapest_wine_750ml_gbp": 140,
       "pricing_notes": "Dinner only — omakase counter",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "taku",
@@ -1930,7 +2082,9 @@
       "avg_dinner_gbp": 260,
       "cheapest_wine_750ml_gbp": 90,
       "pricing_notes": "Omakase tasting menu (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.amamotolondon.com/menu",
+      "wine_list_url": "https://www.amamotolondon.com/wine-list"
     },
     {
       "id": "the-clove-club",
@@ -1955,7 +2109,9 @@
       "avg_dinner_gbp": 215,
       "cheapest_wine_750ml_gbp": 68,
       "pricing_notes": "Shorter lunch menu Thu–Sat; full dinner tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-harwood-arms",
@@ -1980,7 +2136,9 @@
       "avg_dinner_gbp": 78,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "3-course fixed-price gastropub menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-ledbury",
@@ -2005,7 +2163,9 @@
       "avg_dinner_gbp": 235,
       "cheapest_wine_750ml_gbp": 88,
       "pricing_notes": "Tasting menu for lunch (Fri–Sun) and dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.theledbury.com/menus",
+      "wine_list_url": "https://www.theledbury.com/food-wine"
     },
     {
       "id": "the-ninth",
@@ -2030,7 +2190,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://theninthlondon.com/menu/",
+      "wine_list_url": null
     },
     {
       "id": "tom-brown-at-the-capital",
@@ -2055,7 +2217,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "3-course à la carte average (lunch & dinner); wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "trinity",
@@ -2080,7 +2244,9 @@
       "avg_dinner_gbp": 108,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "3-course seasonal menu; lunch Wed–Sun",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://trinityrestaurant.co.uk/menus/",
+      "wine_list_url": "https://trinityrestaurant.co.uk/wine/"
     },
     {
       "id": "trishna",
@@ -2105,7 +2271,9 @@
       "avg_dinner_gbp": 130,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.trishnalondon.com/menus/?mainsite=yes",
+      "wine_list_url": null
     },
     {
       "id": "trivet",
@@ -2130,7 +2298,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "3-course à la carte average; wine list by chronology",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://trivetrestaurant.co.uk/cellar/"
     },
     {
       "id": "umu",
@@ -2155,7 +2325,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.umurestaurant.com/menus",
+      "wine_list_url": null
     },
     {
       "id": "veeraswamy",
@@ -2180,7 +2352,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.veeraswamy.com/menu/",
+      "wine_list_url": "https://www.veeraswamy.com/drinks/"
     },
     {
       "id": "wild-honey-st-james",
@@ -2205,7 +2379,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 56,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://wildhoneystjames.com/menus-wild-honey/",
+      "wine_list_url": null
     },
     {
       "id": "allium-at-askham-hall",
@@ -2230,7 +2406,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.askhamhall.co.uk/our-wine/"
     },
     {
       "id": "cedar-tree",
@@ -2255,7 +2433,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 30,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://farlamhall.com/food-drink/"
     },
     {
       "id": "fifty-two-harrogate",
@@ -2280,7 +2460,9 @@
       "avg_dinner_gbp": 140,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Dinner only — interactive chef’s table tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.ruddingpark.co.uk/events/sample-menus/",
+      "wine_list_url": null
     },
     {
       "id": "forest-side",
@@ -2305,7 +2487,9 @@
       "avg_dinner_gbp": 75,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.theforestside.com/restaurant/menus/",
+      "wine_list_url": "https://www.theforestside.com/drinks/wine/"
     },
     {
       "id": "forge",
@@ -2330,7 +2514,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 32,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "heft",
@@ -2355,7 +2541,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://hefthighnewton.co.uk/sample-menu/",
+      "wine_list_url": null
     },
     {
       "id": "house-of-tides",
@@ -2380,7 +2568,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 30,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.houseoftides.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "joro-oughtibridge",
@@ -2405,7 +2595,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "5-course lunch; 8-course tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "lenclume",
@@ -2430,7 +2622,9 @@
       "avg_dinner_gbp": 250,
       "cheapest_wine_750ml_gbp": 78,
       "pricing_notes": "Full tasting menu for lunch and dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.lenclume.co.uk/sample-menu",
+      "wine_list_url": null
     },
     {
       "id": "lake-road-kitchen",
@@ -2455,7 +2649,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.lakeroadkitchen.co.uk/sample-menus",
+      "wine_list_url": null
     },
     {
       "id": "mana",
@@ -2480,7 +2676,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "moor-hall",
@@ -2505,7 +2703,9 @@
       "avg_dinner_gbp": 245,
       "cheapest_wine_750ml_gbp": 68,
       "pricing_notes": "4-course lunch menu; 8-course dinner tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://moorhall.com/moor-hall/menus",
+      "wine_list_url": null
     },
     {
       "id": "northcote",
@@ -2530,7 +2730,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.northcote.com/dining-at-northcote/the-restaurant/",
+      "wine_list_url": "https://www.northcote.com/dining-at-northcote/northcote-wine-cellar/"
     },
     {
       "id": "old-stamp-house",
@@ -2555,7 +2757,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "pentonbridge-inn",
@@ -2580,7 +2784,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.pentonbridgeinn.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "pine",
@@ -2605,7 +2811,9 @@
       "avg_dinner_gbp": 165,
       "cheapest_wine_750ml_gbp": 54,
       "pricing_notes": "Dinner tasting menu (Fri–Sat lunch seasonally)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "pipe-and-glass",
@@ -2630,7 +2838,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.pipeandglass.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-myse",
@@ -2655,7 +2865,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "rogan-co",
@@ -2680,7 +2892,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "roots",
@@ -2705,7 +2919,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "shaun-rankin-at-grantley-hall",
@@ -2730,7 +2946,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 32,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "skof-manchester",
@@ -2755,7 +2973,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "4-course lunch menu; 12- or 15-course dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.skofmanchester.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "so-lo",
@@ -2780,7 +3000,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.restaurantsolo.co.uk/journal/pdfviewer/lunch-menu/",
+      "wine_list_url": null
     },
     {
       "id": "solstice-by-kenny-atkinson",
@@ -2805,7 +3027,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "source",
@@ -2830,7 +3054,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thegilpin.co.uk/dining/",
+      "wine_list_url": null
     },
     {
       "id": "the-angel",
@@ -2855,7 +3081,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://angelhetton.co.uk/festive-menu/",
+      "wine_list_url": null
     },
     {
       "id": "the-barn",
@@ -2880,7 +3108,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 32,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://moorhall.com/the-barn/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-black-swan-at-oldstead",
@@ -2905,7 +3135,9 @@
       "avg_dinner_gbp": 175,
       "cheapest_wine_750ml_gbp": 55,
       "pricing_notes": "Dinner tasting menu (Sat lunch seasonally)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-cottage-in-the-wood",
@@ -2930,7 +3162,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-dog-and-gun",
@@ -2955,7 +3189,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.dogandgunskelton.co.uk/sample-menus.html",
+      "wine_list_url": null
     },
     {
       "id": "the-samling",
@@ -2980,7 +3216,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.thesamlinghotel.co.uk/menus/",
+      "wine_list_url": "https://www.thesamlinghotel.co.uk/featuresnew/wine/"
     },
     {
       "id": "the-star-inn-at-harome",
@@ -3005,7 +3243,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "white-swan",
@@ -3030,7 +3270,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.whiteswanatfence.co.uk/menu-examples/",
+      "wine_list_url": null
     },
     {
       "id": "winteringham-fields",
@@ -3055,7 +3297,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.winteringhamfields.co.uk/sample-menus",
+      "wine_list_url": null
     },
     {
       "id": "33-the-homend",
@@ -3080,7 +3324,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.33thehomendledbury.co.uk/about",
+      "wine_list_url": null
     },
     {
       "id": "acleaf",
@@ -3105,7 +3351,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.acleaf.co.uk/menus/",
+      "wine_list_url": null
     },
     {
       "id": "artichoke",
@@ -3130,7 +3378,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.artichokerestaurant.co.uk/our-menus/",
+      "wine_list_url": "https://www.artichokerestaurant.co.uk/product/wine-pairing-half-bottles/"
     },
     {
       "id": "ben-wilkinson-at-the-pass",
@@ -3155,7 +3405,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Evening tasting menu only (Wed–Sat); wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "bulrush-bristol",
@@ -3180,7 +3432,9 @@
       "avg_dinner_gbp": 98,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Set lunch Fri–Sat; tasting menu at dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.bulrushrestaurant.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "gidleigh-park",
@@ -3205,7 +3459,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "gravetye-manor",
@@ -3230,7 +3486,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "hide-and-fox",
@@ -3255,7 +3513,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch Fri–Sat; 8-course dinner tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://hideandfox.co.uk/wine-kent-restaurants/"
     },
     {
       "id": "interlude",
@@ -3280,7 +3540,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 32,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.restaurant-interlude.co.uk/menu",
+      "wine_list_url": null
     },
     {
       "id": "le-champignon-sauvage",
@@ -3305,7 +3567,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.lechampignonsauvage.co.uk/cheltenham-menu.html",
+      "wine_list_url": "https://www.lechampignonsauvage.co.uk/restaurant-wine.html"
     },
     {
       "id": "lumiere",
@@ -3330,7 +3594,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://lumiererestaurant.co.uk/our-menus",
+      "wine_list_url": "https://lumiererestaurant.co.uk/our-wine"
     },
     {
       "id": "lympstone-manor",
@@ -3355,7 +3621,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://lympstonemanor.co.uk/dine/menus/",
+      "wine_list_url": "https://lympstonemanor.co.uk/vineyard-wine/"
     },
     {
       "id": "mare-by-rafael-cagali",
@@ -3380,7 +3648,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.marehove.com/menu",
+      "wine_list_url": null
     },
     {
       "id": "mark-poynton-at-caistor-hall",
@@ -3405,7 +3675,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "meadowsweet",
@@ -3430,7 +3702,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "midsummer-house",
@@ -3455,7 +3729,9 @@
       "avg_dinner_gbp": 245,
       "cheapest_wine_750ml_gbp": 68,
       "pricing_notes": "5-course lunch menu; 10-course dinner tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://midsummerhouse.co.uk/menu/",
+      "wine_list_url": "https://midsummerhouse.co.uk/drinks/"
     },
     {
       "id": "morston-hall",
@@ -3480,7 +3756,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://morstonhall.com/dining/",
+      "wine_list_url": null
     },
     {
       "id": "nut-tree-inn",
@@ -3505,7 +3783,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://nuttreeinn.co.uk/menus/",
+      "wine_list_url": null
     },
     {
       "id": "olive-tree",
@@ -3530,7 +3810,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://olivetreebath.co.uk/restaurant-bar-menus/",
+      "wine_list_url": null
     },
     {
       "id": "osip",
@@ -3555,7 +3837,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Farm-to-table tasting menu (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "outlaw-s-fish-kitchen",
@@ -3580,7 +3864,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "outlaws-new-road",
@@ -3605,7 +3891,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Set seafood menu (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "paul-ainsworth-at-no-6",
@@ -3630,7 +3918,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://paul-ainsworth-no6.co.uk/menus/a-la-carte/",
+      "wine_list_url": "https://paul-ainsworth-no6.co.uk/menus/wine-list/"
     },
     {
       "id": "pea-porridge",
@@ -3655,7 +3945,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://peaporridge.co.uk/peaprridge-menu-bury-st-edmunds/",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-hywel-jones-small-by-lucknam-park-small",
@@ -3680,7 +3972,9 @@
       "avg_dinner_gbp": 80,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.lucknampark.co.uk/room-service-menus/",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-twenty-two",
@@ -3705,7 +3999,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.restaurant22.co.uk/menus/",
+      "wine_list_url": "https://www.restaurant22.co.uk/wine/"
     },
     {
       "id": "sorrel",
@@ -3730,7 +4026,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "sportsman",
@@ -3755,7 +4053,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "5-course tasting menu (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "stark",
@@ -3780,7 +4080,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "starling",
@@ -3805,7 +4107,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://starlingbistro.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-bybrook",
@@ -3830,7 +4134,9 @@
       "avg_dinner_gbp": 80,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-coach",
@@ -3855,7 +4161,9 @@
       "avg_dinner_gbp": 80,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thecoachmarlow.co.uk/sunday-menu-the-coach/",
+      "wine_list_url": null
     },
     {
       "id": "the-dining-room",
@@ -3880,7 +4188,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.whatleymanor.com/eat-and-drink/"
     },
     {
       "id": "the-fordwich-arms",
@@ -3905,7 +4215,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-elephant",
@@ -3930,7 +4242,9 @@
       "avg_dinner_gbp": 120,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "3-course à la carte average (lunch & dinner); wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.elephantrestaurant.co.uk/our-menus/",
+      "wine_list_url": null
     },
     {
       "id": "the-fat-duck",
@@ -3955,7 +4269,9 @@
       "avg_dinner_gbp": 325,
       "cheapest_wine_750ml_gbp": 115,
       "pricing_notes": "Fixed Anthology tasting menu (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thefatduck.co.uk/explore/anthology/",
+      "wine_list_url": "https://thefatduck.co.uk/drinks-list"
     },
     {
       "id": "the-hand-and-flowers",
@@ -3980,7 +4296,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "3-course à la carte average; set lunch Wed–Fri",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thehandandflowers.co.uk/dining",
+      "wine_list_url": null
     },
     {
       "id": "the-hind-s-head",
@@ -4005,7 +4323,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.hindsheadbray.com/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-latymer",
@@ -4030,7 +4350,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-masons-arms",
@@ -4055,7 +4377,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 32,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://masonsarmsdevon.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-neptune",
@@ -4080,7 +4404,9 @@
       "avg_dinner_gbp": 108,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Dinner only — 6-course coastal tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://theneptune.co.uk/restaurant/",
+      "wine_list_url": null
     },
     {
       "id": "the-tudor-pass",
@@ -4105,7 +4431,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://alexanderhotels.co.uk/great-fosters/food-drink/"
     },
     {
       "id": "the-waterside-inn",
@@ -4130,7 +4458,9 @@
       "avg_dinner_gbp": 225,
       "cheapest_wine_750ml_gbp": 85,
       "pricing_notes": "3-course à la carte or Menu Exceptionnel",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.waterside-inn.co.uk/menus/",
+      "wine_list_url": "https://www.waterside-inn.co.uk/wine/"
     },
     {
       "id": "ugly-butterfly-by-adam-handling",
@@ -4155,7 +4485,9 @@
       "avg_dinner_gbp": 118,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "4-course coastal menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "wilsons-bristol",
@@ -4180,7 +4512,9 @@
       "avg_dinner_gbp": 75,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Set lunch Wed–Sat; 6-course dinner tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.wilsonsbristol.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "woven-by-adam-smith",
@@ -4205,7 +4539,9 @@
       "avg_dinner_gbp": 100,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "adam-s",
@@ -4230,7 +4566,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.adamsrestaurant.co.uk/food-menu-british-contemporary-fine-dining-adams/",
+      "wine_list_url": "https://www.adamsrestaurant.co.uk/wine-list-wine-pairings-adams-restaurant/"
     },
     {
       "id": "alchemilla",
@@ -4255,7 +4593,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.alchemillarestaurant.uk/menu/",
+      "wine_list_url": null
     },
     {
       "id": "grace-savour",
@@ -4280,7 +4620,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Dinner service only — tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "hambleton-hall",
@@ -4305,7 +4647,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.hambletonhall.com/dine-with-us/december-weekday-lunch-menu/",
+      "wine_list_url": null
     },
     {
       "id": "john-s-house",
@@ -4330,7 +4674,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Evening tasting menu only (Wed–Sat)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.johnshouse.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "opheem",
@@ -4355,7 +4701,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": 55,
       "pricing_notes": "5-course lunch menu; 10-course dinner tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://opheem.com/menu/",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-sat-bains",
@@ -4380,7 +4728,9 @@
       "avg_dinner_gbp": 195,
       "cheapest_wine_750ml_gbp": 62,
       "pricing_notes": "Dinner only — 7- or 10-course tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "simpsons",
@@ -4405,7 +4755,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.simpsonsrestaurant.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-boat-lichfield",
@@ -4430,7 +4782,9 @@
       "avg_dinner_gbp": 105,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Set lunch Fri–Sat; tasting menu at dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-cross",
@@ -4455,7 +4809,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.thecrosskenilworth.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "the-royal-oak",
@@ -4480,7 +4836,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-wilderness-birmingham",
@@ -4505,7 +4863,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 46,
       "pricing_notes": "Dinner only — 8-course tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.wearethewilderness.co.uk/drink"
     },
     {
       "id": "upstairs-by-tom-shepherd",
@@ -4530,7 +4890,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Dinner service only — tasting menu; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.upstairs.restaurant/menu",
+      "wine_list_url": null
     },
     {
       "id": "1887-torridon",
@@ -4555,7 +4917,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Dinner only — Highland tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "avery",
@@ -4580,7 +4944,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "cail-bruich",
@@ -4605,7 +4971,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "Set lunch Thu–Sat; tasting menu at dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.cailbruich.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "condita",
@@ -4630,7 +4998,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.condita.co.uk/dining/",
+      "wine_list_url": null
     },
     {
       "id": "heron",
@@ -4655,7 +5025,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.heron.scot/menu",
+      "wine_list_url": null
     },
     {
       "id": "killiecrankie-house",
@@ -4680,7 +5052,9 @@
       "avg_dinner_gbp": 135,
       "cheapest_wine_750ml_gbp": 52,
       "pricing_notes": "Dinner only — Scottish-Japanese tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://killiecrankiehouse.com/about-the-menu",
+      "wine_list_url": "https://killiecrankiehouse.com/drink"
     },
     {
       "id": "loch-bay",
@@ -4705,7 +5079,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch available Wed–Fri; à la carte or tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "lyla-edinburgh",
@@ -4730,7 +5106,9 @@
       "avg_dinner_gbp": 165,
       "cheapest_wine_750ml_gbp": 58,
       "pricing_notes": "5-course lunch Fri–Sat; 10-course dinner tasting",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "martin-wishart",
@@ -4755,7 +5133,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://restaurantmartinwishart.co.uk/menus/",
+      "wine_list_url": null
     },
     {
       "id": "restaurant-andrew-fairlie",
@@ -4780,7 +5160,9 @@
       "avg_dinner_gbp": 215,
       "cheapest_wine_750ml_gbp": 74,
       "pricing_notes": "Dinner only — à la carte or tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.andrewfairlie.co.uk/menus/",
+      "wine_list_url": "https://www.andrewfairlie.co.uk/menus/aperitifs-wine-digestifs/"
     },
     {
       "id": "the-glenturret-lalique",
@@ -4805,7 +5187,9 @@
       "avg_dinner_gbp": 210,
       "cheapest_wine_750ml_gbp": 72,
       "pricing_notes": "Dinner tasting menu only (Fri–Sat lunch seasonally)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.theglenturretrestaurant.com/pages/tasting-menu",
+      "wine_list_url": "https://www.theglenturretrestaurant.com/pages/wine-list"
     },
     {
       "id": "the-kitchin",
@@ -4830,7 +5214,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": 48,
       "pricing_notes": "Set lunch menu; à la carte & tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://thekitchin.com/menus/",
+      "wine_list_url": "https://thekitchin.com/drinks/"
     },
     {
       "id": "the-peat-inn",
@@ -4855,7 +5241,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 40,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.thepeatinn.co.uk/restaurant/menu/",
+      "wine_list_url": "https://www.thepeatinn.co.uk/restaurant/cellar/"
     },
     {
       "id": "timberyard",
@@ -4880,7 +5268,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 42,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.timberyard.co/sample-menus",
+      "wine_list_url": null
     },
     {
       "id": "unalome-small-by-graeme-cheevers-small",
@@ -4905,7 +5295,9 @@
       "avg_dinner_gbp": 125,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Shorter lunch menu; full tasting menu for dinner; wine list not published online",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.unalomebygc.com/menus",
+      "wine_list_url": "https://www.unalomebygc.com/drink-1"
     },
     {
       "id": "beach-house",
@@ -4930,7 +5322,9 @@
       "avg_dinner_gbp": 110,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Lunch Fri–Sun; tasting menu for dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://beachhouseoxwich.co.uk/menus/",
+      "wine_list_url": "https://beachhouseoxwich.co.uk/wine-bar/"
     },
     {
       "id": "gorse-cardiff",
@@ -4955,7 +5349,9 @@
       "avg_dinner_gbp": 88,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "4-course lunch Fri–Sat; 7- or 10-course dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://www.gorserestaurant.co.uk/menus",
+      "wine_list_url": null
     },
     {
       "id": "home",
@@ -4980,7 +5376,9 @@
       "avg_dinner_gbp": 115,
       "cheapest_wine_750ml_gbp": 44,
       "pricing_notes": "Dinner only — surprise 8-course tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://homeatpenarth.co.uk/menus/",
+      "wine_list_url": null
     },
     {
       "id": "sosban-and-the-old-butchers",
@@ -5005,7 +5403,9 @@
       "avg_dinner_gbp": 145,
       "cheapest_wine_750ml_gbp": null,
       "pricing_notes": "Dinner only — surprise tasting menu; bespoke wine pairing",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "the-whitebrook",
@@ -5030,7 +5430,9 @@
       "avg_dinner_gbp": 90,
       "cheapest_wine_750ml_gbp": 50,
       "pricing_notes": "3-course à la carte average (lunch & dinner)",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "walnut-tree",
@@ -5055,7 +5457,9 @@
       "avg_dinner_gbp": 85,
       "cheapest_wine_750ml_gbp": 34,
       "pricing_notes": "3-course à la carte average",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": "https://www.houseofcaradog.com/eat-drink/"
     },
     {
       "id": "ynyshir",
@@ -5080,7 +5484,9 @@
       "avg_dinner_gbp": 385,
       "cheapest_wine_750ml_gbp": 95,
       "pricing_notes": "Dinner-only 30-course tasting experience",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": null,
+      "wine_list_url": null
     },
     {
       "id": "ox-belfast",
@@ -5105,7 +5511,9 @@
       "avg_dinner_gbp": 95,
       "cheapest_wine_750ml_gbp": 38,
       "pricing_notes": "3-course set lunch; 6-course tasting dinner",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://oxbelfast.com/lunch-menu/",
+      "wine_list_url": null
     },
     {
       "id": "the-muddlers-club",
@@ -5130,7 +5538,9 @@
       "avg_dinner_gbp": 88,
       "cheapest_wine_750ml_gbp": 36,
       "pricing_notes": "Dinner only — 7-course tasting menu",
-      "pricing_last_updated": "21/12/2026"
+      "pricing_last_updated": "21/12/2026",
+      "sample_menu_url": "https://themuddlersclubbelfast.com/menus",
+      "wine_list_url": null
     }
   ],
   "review_stats": [
